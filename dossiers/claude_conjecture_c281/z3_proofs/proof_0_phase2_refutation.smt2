@@ -1,0 +1,8 @@
+(declare-const refseq_replaced Int)
+(declare-const refseq_suppressed Int)
+(declare-const refseq_total Int)
+(assert (= refseq_total 5))
+(assert (= refseq_suppressed 1))
+(assert (= refseq_replaced 1))
+(assert (not (not (and (= refseq_suppressed 0) (= refseq_replaced 0)))))
+(check-sat)

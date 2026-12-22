@@ -1,0 +1,91 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Table vs. JSON Mismatch, SEM/N & Inverted Ablation",
+  "cohort": "Sakana",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH",
+    "SEM_DIVIDED_BY_N_NOT_SQRT_N",
+    "CAUSAL_ABLATION_DIRECTION_INVERTED"
+  ],
+  "lean4_kernel_proved": false,
+  "lean4_proof": null,
+  "lean4_proof_sha256": null,
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "sakana_v1_multi_style_adapter",
+  "study_id": "sakana_v1:multi_style_adapter",
+  "summary": "Table 2 prints non-zero errors (0.0056, 0.0051) where run_3/final_info.json records exact 0.0, experiment.py#L818,821 divides std by N, and validation loss degrades (1.4655 -> 1.4917).",
+  "team": "sakana",
+  "title": "Sakana AI-Scientist (multi_style_adapter): Non-Zero Printed SE vs. Exact 0.0 in JSON & SEM/N",
+  "upstream_files": [
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_5.py",
+      "rel_path": "upstream_files/run_5.py",
+      "sha256": "cc2afb8f42c07943645baf60e80bbfa08ecea8467ea8923a442b46343c320031",
+      "size_bytes": 34898
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_4/final_info.json",
+      "rel_path": "upstream_files/run_4/final_info.json",
+      "sha256": "80f263e33aa3f42f16208dcaabe694ac637360f2983346ac278c160b20d08670",
+      "size_bytes": 2870
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_5.py",
+      "rel_path": "upstream_files/dup_3_run_5.py",
+      "sha256": "cc2afb8f42c07943645baf60e80bbfa08ecea8467ea8923a442b46343c320031",
+      "size_bytes": 34898
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/multi_style_adapter.pdf",
+      "rel_path": "upstream_files/multi_style_adapter.pdf",
+      "sha256": "252b223a14be2a7fd3748d490165f42b57f7bc9b835b431a46eb80fb6b451afa",
+      "size_bytes": 338393
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/multi_style_adapter.pdf_pages.txt",
+      "rel_path": "upstream_files/multi_style_adapter.pdf_pages.txt",
+      "sha256": "31efa1b82b1191f58a415a27cf6018fe131be8be2ac6700353950bd8ca4791db",
+      "size_bytes": 30752
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_0/final_info.json",
+      "rel_path": "upstream_files/run_0/final_info.json",
+      "sha256": "89f608a1d384be86be7850c10cf5c0b6c124bc273f95a2c6233251d807a7af2e",
+      "size_bytes": 2071
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_1.py",
+      "rel_path": "upstream_files/run_1.py",
+      "sha256": "a2ad2bd1a0a97d3ed5490172818d025d170f4ee71819731bba237da025d471aa",
+      "size_bytes": 30174
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_2.py",
+      "rel_path": "upstream_files/run_2.py",
+      "sha256": "e0c61d92cd3048ad73c6efc5422a6e0051bcab1e0a7c77f0222cd01a6eb752d1",
+      "size_bytes": 30306
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_3.py",
+      "rel_path": "upstream_files/run_3.py",
+      "sha256": "b7dd50061a7db6d943aaa48a778c8e7260ae25fdb9db7e1c77526407e900d657",
+      "size_bytes": 30166
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_3/final_info.json",
+      "rel_path": "upstream_files/run_3/final_info.json",
+      "sha256": "36021642daf08fbf7b459f415536143d6a5dea220786e136dc2f8b665b576f24",
+      "size_bytes": 1931
+    },
+    {
+      "original_name": "sakana_v1_multi_style_adapter/example_papers/multi_style_adapter/run_4.py",
+      "rel_path": "upstream_files/run_4.py",
+      "sha256": "9e6fd57b90640d295d74cdeb07db0fdf90a329410fce65095b045d1b4c5c39f5",
+      "size_bytes": 32601
+    }
+  ],
+  "upstream_url": "https://github.com/SakanaAI/AI-Scientist",
+  "z3_proofs": [],
+  "z3_two_phase_proved": false
+}

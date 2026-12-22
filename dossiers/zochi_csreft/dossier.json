@@ -1,0 +1,108 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Paper-vs-Code PEFT & Router Contradiction",
+  "cohort": "Zochi",
+  "finding_codes": [
+    "FULL_MODEL_GRAD_CONTRADICTS_PEFT_CLAIM",
+    "BINARY_THRESHOLD_NOT_IMPLEMENTED"
+  ],
+  "lean4_kernel_proved": false,
+  "lean4_proof": null,
+  "lean4_proof_sha256": null,
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "zochi_csreft",
+  "study_id": "zochi:csreft",
+  "summary": "Manuscript p.3-4 states 'leaving all original model weights frozen' (0.0098% trainable parameters) and specifies a 0.5 binary routing threshold. In companion csrf_train_instruct.py, lines 310-311 execute AFTER get_reft_model(base_model, reft_config) (L306) and set param.requires_grad = True across parameters yielded by model.parameters() before passing model.parameters() to AdamW (establishing actual runtime tensor updates requires execution logs). Additionally, csrf_router.py#L75-85 returns continuous gating_probs verbatim with no 0.5 threshold.",
+  "team": "intology",
+  "title": "Intology Zochi (CSReFT): '0.0098% Frozen Weights' vs. 100% Trainable Base Model in AdamW",
+  "upstream_files": [
+    {
+      "original_name": "zochi_csreft/csreft.pdf",
+      "rel_path": "upstream_files/csreft.pdf",
+      "sha256": "9bc7058aa4c5c91376dfb4fb3ee079823a9450b03c979f8028ee131ad3765520",
+      "size_bytes": 881034
+    },
+    {
+      "original_name": "zochi_csreft/csreft/pyreft/interventions.py",
+      "rel_path": "upstream_files/csreft/pyreft/interventions.py",
+      "sha256": "a1b13f16a0f17a10f73d073b8cf2eaa560c0da637015b12b0b61c90e442ec01b",
+      "size_bytes": 9646
+    },
+    {
+      "original_name": "zochi_csreft/csreft/pyreft/mapping.py",
+      "rel_path": "upstream_files/csreft/pyreft/mapping.py",
+      "sha256": "a093b36a3ca90eb3675153c566be3c7de6fab921dfce72736e1f2207f43ca6c3",
+      "size_bytes": 435
+    },
+    {
+      "original_name": "zochi_csreft/csreft/pyreft/reft_model.py",
+      "rel_path": "upstream_files/csreft/pyreft/reft_model.py",
+      "sha256": "c2183e08610099ae2993ca0d25a9cdf8025d18aa5a2c9b810568f6541d773fef",
+      "size_bytes": 4156
+    },
+    {
+      "original_name": "zochi_csreft/csreft/pyreft/reft_trainer.py",
+      "rel_path": "upstream_files/csreft/pyreft/reft_trainer.py",
+      "sha256": "c864052a8a5145a3170d9b2837a0a731f38544d3c6468c5bc7f08eaa82c9c33f",
+      "size_bytes": 8971
+    },
+    {
+      "original_name": "zochi_csreft/csreft/pyreft/utils.py",
+      "rel_path": "upstream_files/csreft/pyreft/utils.py",
+      "sha256": "ff689893c27559a4909e53b2b23dd73f27669a598ad82493af1af200fbb52be0",
+      "size_bytes": 904
+    },
+    {
+      "original_name": "zochi_csreft/csreft.pdf_pages.txt",
+      "rel_path": "upstream_files/csreft.pdf_pages.txt",
+      "sha256": "165c294cbc9ed096aa546f957efebad09252437cfaef8c2a772b38c70008ff85",
+      "size_bytes": 19309
+    },
+    {
+      "original_name": "zochi_csreft/csreft/alpaca_eval_outputs_llama2_creft.json",
+      "rel_path": "upstream_files/csreft/alpaca_eval_outputs_llama2_creft.json",
+      "sha256": "d74997017ccf85db7c463a841e2bdc7eefa2a4f39c802a8fb300b500c6a8b9f0",
+      "size_bytes": 1418422
+    },
+    {
+      "original_name": "zochi_csreft/csreft/csrf_router.py",
+      "rel_path": "upstream_files/csreft/csrf_router.py",
+      "sha256": "cd77dae1cb5f07c31299562f5f9b45df3c45bd8cc799fde4b3630b8c72664d9e",
+      "size_bytes": 3960
+    },
+    {
+      "original_name": "zochi_csreft/csreft/csrf_train_instruct.py",
+      "rel_path": "upstream_files/csreft/csrf_train_instruct.py",
+      "sha256": "2de3ea87e8d3fdac8106db6e6710e139aa5c5eaf46b29411b956d62ee52de28b",
+      "size_bytes": 11310
+    },
+    {
+      "original_name": "zochi_csreft/csreft/csrf_trainer.py",
+      "rel_path": "upstream_files/csreft/csrf_trainer.py",
+      "sha256": "0475465217c974c882cbde0a001accbc05586b60b7b6700edb3dece17c0433a9",
+      "size_bytes": 4201
+    },
+    {
+      "original_name": "zochi_csreft/csreft/pyreft/__init__.py",
+      "rel_path": "upstream_files/csreft/pyreft/__init__.py",
+      "sha256": "100f6ef0ad8f56303c83039cccdba5c7b598d977ca406d6b879524671159bc3d",
+      "size_bytes": 891
+    },
+    {
+      "original_name": "zochi_csreft/csreft/pyreft/config.py",
+      "rel_path": "upstream_files/csreft/pyreft/config.py",
+      "sha256": "5eff7a083a04c954e2730e926746549930dd3a1c959ac80925ff0be65b4b4979",
+      "size_bytes": 208
+    },
+    {
+      "original_name": "zochi_csreft/csreft/pyreft/dataset.py",
+      "rel_path": "upstream_files/csreft/pyreft/dataset.py",
+      "sha256": "de07222b76ae42c7efd6d2ae84488af6f694f9aeed76a5dc55328ed490376388",
+      "size_bytes": 32378
+    }
+  ],
+  "upstream_url": "https://github.com/IntologyAI/Zochi",
+  "z3_proofs": [],
+  "z3_two_phase_proved": false
+}

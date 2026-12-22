@@ -1,0 +1,121 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Statistical Dispersion Impossibility & SEM/N",
+  "cohort": "Sakana",
+  "finding_codes": [
+    "SEM_DIVIDED_BY_N_NOT_SQRT_N",
+    "NUMERIC_DISPERSION_IMPOSSIBILITY"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "baf8d3ce38be432be85226dfa6094af2790a23b3609ac58604cc4f8622fd5fc6",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "sakana_v1_weight_initialization_grokking",
+  "study_id": "sakana_v1:weight_initialization_grokking",
+  "summary": "Table 1 prints orthogonal initialization steps as 4543 +/- 298 while run_3 records seeds [4340, 2280, 7010] (range 4730, SD 2371.5; Two-Phase Z3 UNSAT under both sample and population dispersion bounds), and experiment.py#L417 divides std by N.",
+  "team": "sakana",
+  "title": "Sakana AI-Scientist (weight_initialization_grokking): 4543 +/- 298 vs. Seeds [4340, 2280, 7010]",
+  "upstream_files": [
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_5.py",
+      "rel_path": "upstream_files/run_5.py",
+      "sha256": "d1e0652d2569e9446f4308b8a835c959665cec7762a0d28f7306144566506e17",
+      "size_bytes": 13602
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_5.py",
+      "rel_path": "upstream_files/dup_2_run_5.py",
+      "sha256": "d1e0652d2569e9446f4308b8a835c959665cec7762a0d28f7306144566506e17",
+      "size_bytes": 13602
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/weight_initialization_grokking.pdf",
+      "rel_path": "upstream_files/weight_initialization_grokking.pdf",
+      "sha256": "b292ffb8d1b2defdec261cb518dffed4590c9f102bc1c19cd86642fc1f488f7e",
+      "size_bytes": 1507162
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/weight_initialization_grokking.pdf_pages.txt",
+      "rel_path": "upstream_files/weight_initialization_grokking.pdf_pages.txt",
+      "sha256": "9a58e557d5504417f0ff5badd513ae7aae29a9de33740d9b6a4ddc3565feaa31",
+      "size_bytes": 30702
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_1.py",
+      "rel_path": "upstream_files/run_1.py",
+      "sha256": "f92277ec6ffc9a1fdb9f5a167fd3d97a3da194a81d2689ce1dad949da3c25bf5",
+      "size_bytes": 13472
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_2.py",
+      "rel_path": "upstream_files/run_2.py",
+      "sha256": "2f48e40fa36b9e9b2cc53bc3d4ded123cb974550800f87441c0678e34f2a5fb6",
+      "size_bytes": 13635
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_3.py",
+      "rel_path": "upstream_files/run_3.py",
+      "sha256": "a82360c74b69db54ac5ac29451fcbf9f11ab02468b500d8877cf8484337ebc89",
+      "size_bytes": 13594
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_3/final_info.json",
+      "rel_path": "upstream_files/run_3/final_info.json",
+      "sha256": "871eeb841871d70676c3abe0a1f6a85a29e2fac4e8ba1d52eff641663054894f",
+      "size_bytes": 3110
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_3/final_info_permutation_0.json",
+      "rel_path": "upstream_files/run_3/final_info_permutation_0.json",
+      "sha256": "22cda8e9b3f4481cc1f9c29bb0a0ac40fa3ec378fbd3da434d10c56ddc770ead",
+      "size_bytes": 155
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_3/final_info_permutation_1.json",
+      "rel_path": "upstream_files/run_3/final_info_permutation_1.json",
+      "sha256": "0f9fbe45662b77c6f89530c61d1473719ce7ff9d6a00ffa1fd1f41391a7c1737",
+      "size_bytes": 153
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_3/final_info_permutation_2.json",
+      "rel_path": "upstream_files/run_3/final_info_permutation_2.json",
+      "sha256": "0cea891524fa2f3382419acaf880bdde0e1adc75012d2a2d4263ca438d77513a",
+      "size_bytes": 164
+    },
+    {
+      "original_name": "sakana_v1_weight_initialization_grokking/example_papers/weight_initialization_grokking/run_4.py",
+      "rel_path": "upstream_files/run_4.py",
+      "sha256": "7f44b39f937bfbc82667fe5a675da0c968dd7529128da781b97410a20402e3e8",
+      "size_bytes": 13634
+    }
+  ],
+  "upstream_url": "https://github.com/SakanaAI/AI-Scientist",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= seed_min 2280)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= seed_max 7010)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= claimed_ci_hw 298)",
+          "id": "premise_2"
+        }
+      ],
+      "goal": "(not (<= (* (/ 23 50) (- seed_max seed_min)) claimed_ci_hw))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "bd5ddaf936e2b984a0684b614a49348010925abd8c16b0581bedd2cde7763028",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "4ef272da6a58c51d6a3e7f70c49f9609703e855be8b98fe7f9aa5e1ca4458790",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

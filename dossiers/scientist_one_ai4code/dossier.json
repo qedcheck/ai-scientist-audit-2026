@@ -1,0 +1,48 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Paper-vs-Code Mechanism & Hyperparameter Drift",
+  "cohort": "ScientistOne",
+  "finding_codes": [
+    "MECHANISM_IMPORTED_BUT_UNCALLED",
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH"
+  ],
+  "lean4_kernel_proved": false,
+  "lean4_proof": null,
+  "lean4_proof_sha256": null,
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "scientist_one_ai4code",
+  "study_id": "scientist_one:ai4code",
+  "summary": "Algorithm 1 claims global bipartite matching over notebook cells with max_len=1024 and lr=1e-4 cross-entropy only. Companion solution_final/main.py imports scipy.optimize.linear_sum_assignment at L12 with 0 calls, sets max_len=256 (L138), and trains with lr=2e-5 (L141) plus 0.5*MarginRankingLoss (L181). (Abstract Kendall tau 0.8356 matches evaluation_metrics.json 0.83564.)",
+  "team": "google_cloud",
+  "title": "Google Cloud ScientistOne (ai4code): Uncalled Bipartite Matcher & Hyperparameter Drift",
+  "upstream_files": [
+    {
+      "original_name": "scientist_one_ai4code/generated-papers/mle/ai4code.pdf",
+      "rel_path": "upstream_files/generated-papers/mle/ai4code.pdf",
+      "sha256": "212ea35a8b21886d68dc88cb4a1aa39401878bb41f091acf18229a07c80704ea",
+      "size_bytes": 3095418
+    },
+    {
+      "original_name": "scientist_one_ai4code/generated-papers/mle/ai4code.pdf_pages.txt",
+      "rel_path": "upstream_files/generated-papers/mle/ai4code.pdf_pages.txt",
+      "sha256": "921a2630d1ba9c941d545ba895b054a70667304790188a152142165285274837",
+      "size_bytes": 33696
+    },
+    {
+      "original_name": "scientist_one_ai4code/solution-code/mle/ai4code/evaluation_metrics.json",
+      "rel_path": "upstream_files/solution-code/mle/ai4code/evaluation_metrics.json",
+      "sha256": "fe9de5e929faf156b33018b5778682716d2382dc8d0f8ae3a8997cb29f97edca",
+      "size_bytes": 664
+    },
+    {
+      "original_name": "scientist_one_ai4code/solution-code/mle/ai4code/search_artifacts/solver/workspace/solution_final/main.py",
+      "rel_path": "upstream_files/solution-code/mle/ai4code/search_artifacts/solver/workspace/solution_final/main.py",
+      "sha256": "7f938500372245bad59f9d9c0c8e72e33fc2d6921297b8dcaeac0db0c1b47195",
+      "size_bytes": 13979
+    }
+  ],
+  "upstream_url": "https://arxiv.org/abs/2605.26340",
+  "z3_proofs": [],
+  "z3_two_phase_proved": false
+}

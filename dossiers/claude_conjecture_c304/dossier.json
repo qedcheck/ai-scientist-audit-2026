@@ -1,0 +1,65 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Silent Primary-Registry Staleness (Focal Locus Suppressed)",
+  "cohort": "ClaudeConjectures",
+  "finding_codes": [
+    "REFSEQ_ACCESSION_SUPPRESSED",
+    "NCBI_ASSEMBLY_SUPPRESSED"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "42489b9afc6ad05e5fcbfcbcb645bfef607293bc0b9c52bc90827ae0e83c6dce",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "claude_conjecture_c304",
+  "study_id": "claude_conjecture:c304",
+  "summary": "Focal macaque retrocopy coordinate NC_041754.1 is suppressed in NCBI RefSeq and 15/96 mammal assemblies in dat4 are suppressed or unresolvable (queried 2026-12-21; Two-Phase Z3 UNSAT).",
+  "team": "anthropic",
+  "title": "Claude Conjectures c304: Focal Macaque RefSeq NC_041754.1 Suppressed + 15/96 Non-Current Assemblies",
+  "upstream_files": [
+    {
+      "original_name": "claude_c304/page_304.json",
+      "rel_path": "upstream_files/claude_c304/page_304.json",
+      "sha256": "e0395de6395e71e6a0a2ae4ebbdaf42af75b50d8b57c2d1299f01e02b6930482",
+      "size_bytes": 38350
+    },
+    {
+      "original_name": "claude_c304/registry_verdicts_304.json",
+      "rel_path": "upstream_files/claude_c304/registry_verdicts_304.json",
+      "sha256": "01d048090cd05f0350b83b04fd5d9eeda702e0a5993855db35acf8360210e5f5",
+      "size_bytes": 49429
+    }
+  ],
+  "upstream_url": "https://conjectures.claude.com/conjectures/c304",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= dat4_cited 96)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= dat4_current 81)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= dat4_non_current 15)",
+          "id": "premise_2"
+        },
+        {
+          "expr": "(= focal_refseq_suppressed 1)",
+          "id": "premise_3"
+        }
+      ],
+      "goal": "(not (and (= dat4_current dat4_cited) (= focal_refseq_suppressed 0)))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "657ddf5e2324c858d0ab01aa9812f808f2c6cb858e5fe28a7830c87f0d8d9e29",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "f212d9a8716a536d5001e58b296bb1da16d2a65a985f478a9ca29dd649c882d0",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

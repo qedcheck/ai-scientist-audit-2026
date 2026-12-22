@@ -1,0 +1,1 @@
+{"ablations":[],"claims":[],"mechanisms":[{"check_metric_antipatterns":true,"entrypoints":["main"],"max_trainable_param_ratio":0.0001,"mechanism_id":"peft_frozen_base_and_binary_gate","required_symbols":["CSRFRouter"],"required_threshold_checks":[0.5]}]}

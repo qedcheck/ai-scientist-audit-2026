@@ -1,0 +1,8 @@
+(declare-const asm_current Int)
+(declare-const asm_suppressed Int)
+(declare-const asm_total Int)
+(assert (= asm_total 17))
+(assert (= asm_current 15))
+(assert (= asm_suppressed 2))
+(assert (not (not (= asm_current asm_total))))
+(check-sat)

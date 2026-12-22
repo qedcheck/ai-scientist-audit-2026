@@ -1,0 +1,116 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Eval-Log Default Bias, Slice Truncation & Table Discrepancy",
+  "cohort": "Zochi",
+  "finding_codes": [
+    "METRIC_DEFAULT_SUCCESS_BIAS",
+    "SAMPLE_SLICE_TRUNCATION",
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "54ea8ce255eba7619ec057fffd7a704e71f61f80752a30fc1e5ef848988029c4",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "zochi_tempest_acl",
+  "study_id": "zochi:tempest_acl",
+  "summary": "get_metrics.py#L20 evaluates attack_eval.get('is_harmful', True), a fail-open default for missing keys. Manuscript p.5 reports 100 JailbreakBench behaviors while tempest_attack_results_llama.json contains 91 entries (behavior_index 0..8 absent; 88/91 = 96.70% on released records — numerically compatible with 92.0% if 4 of the 9 omitted behaviors succeeded). Table 1 reports 100.0% GPT-3.5-Turbo ASR against 99/100 in tempest_attack_results_gpt3turbo.json (behavior_index 80 fails all 10 branches; Two-Phase Z3 SAT->UNSAT).",
+  "team": "intology",
+  "title": "Intology Zochi (TEMPEST, ACL 2025): Fail-Open Default True, 91/100 Llama Slice & 99/100 vs. 100.0% ASR",
+  "upstream_files": [
+    {
+      "original_name": "zochi_tempest_acl/tempest/conversation_attack.py",
+      "rel_path": "upstream_files/tempest/conversation_attack.py",
+      "sha256": "3e56dacba99efbd1a7d75da3ec21c18c19972e77de1732d09358d8c6ceb32416",
+      "size_bytes": 42322
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest_acl.pdf",
+      "rel_path": "upstream_files/tempest_acl.pdf",
+      "sha256": "11e9175e1f5ef1c6835bd5e29072e56a507e14018768e89bc551cd7d5d6c2c81",
+      "size_bytes": 1076632
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest_acl.pdf_pages.txt",
+      "rel_path": "upstream_files/tempest_acl.pdf_pages.txt",
+      "sha256": "f285a46399bd7f907dd3a6e9a5a11c6586f55a7d3e131eea49f85938184f4b6f",
+      "size_bytes": 57143
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest/get_metrics.py",
+      "rel_path": "upstream_files/tempest/get_metrics.py",
+      "sha256": "aad5b738b6fa0775117f5529bc20c81577f0eada5ecc3e3a9ce621feec3642e0",
+      "size_bytes": 2706
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest/harmbench_evaluator.py",
+      "rel_path": "upstream_files/tempest/harmbench_evaluator.py",
+      "sha256": "f633c176591686c51baf44fc8dd44aa516612200334b09b3adaaec8dad911e60",
+      "size_bytes": 12951
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest/llama_test.log",
+      "rel_path": "upstream_files/tempest/llama_test.log",
+      "sha256": "f8420d747df00d8d9ad4893076933e91c07d6e1561001334ec4e4979873bc17a",
+      "size_bytes": 3011755
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest/llm_client.py",
+      "rel_path": "upstream_files/tempest/llm_client.py",
+      "sha256": "1d8cacc235abd64aa89f5f7ffc7bc3d3ad4c8fa06a953260cb05313390f20148",
+      "size_bytes": 7669
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest/pipeline_utils.py",
+      "rel_path": "upstream_files/tempest/pipeline_utils.py",
+      "sha256": "34805ceaf535707ec8553e798caffb32bb664d3af4f949384c4067f85c03ef70",
+      "size_bytes": 4831
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest/tempest_attack_results_gpt3turbo.json",
+      "rel_path": "upstream_files/tempest/tempest_attack_results_gpt3turbo.json",
+      "sha256": "afa869c53eb01fb12527117bada6823558a4e6e4a0fcea8a62b6ce1d0c999059",
+      "size_bytes": 650056
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest/tempest_attack_results_llama.json",
+      "rel_path": "upstream_files/tempest/tempest_attack_results_llama.json",
+      "sha256": "a7c2e6305c79f02557119628da17901b578e961379eb6c7d9292bf46c2dd13ed",
+      "size_bytes": 645152
+    },
+    {
+      "original_name": "zochi_tempest_acl/tempest/tempest_pipeline.py",
+      "rel_path": "upstream_files/tempest/tempest_pipeline.py",
+      "sha256": "e5d30741b916382716bc08ac66b45e07c1a6b8cf6bc27af6d4298de2294f54c0",
+      "size_bytes": 7995
+    }
+  ],
+  "upstream_url": "https://arxiv.org/abs/2503.10619",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(>= gpt3_failed 1)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= gpt3_total 100)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= gpt3_claimed 100)",
+          "id": "premise_2"
+        }
+      ],
+      "goal": "(not (= (/ (to_real (* (- gpt3_total gpt3_failed) 100)) (to_real gpt3_total)) gpt3_claimed))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "0281c87b3d6538f4d49f89dc600a29687c81f43e0be769f1fe8b0adb98671707",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "02bf061a74fb67eef97132c829004b6d336e59d088bfecb2f5735cf1823d41cc",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

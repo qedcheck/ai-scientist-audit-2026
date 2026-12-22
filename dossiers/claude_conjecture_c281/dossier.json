@@ -1,0 +1,60 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Silent Primary-Registry Staleness (RefSeq Suppressed)",
+  "cohort": "ClaudeConjectures",
+  "finding_codes": [
+    "REFSEQ_ACCESSION_SUPPRESSED"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "d2ca951c10a57801b32e993a08afef052a0512c3e22c71eb7e13c311d98011c9",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "claude_conjecture_c281",
+  "study_id": "claude_conjecture:c281",
+  "summary": "Cross-species comparative macaque RefSeq anchor NC_041773.1 is suppressed in NCBI RefSeq (XP_028697439.1 superseded), without page disclosure; human GRCh38 and gnomAD/GTEx citations remain active (queried 2026-12-21).",
+  "team": "anthropic",
+  "title": "Claude Conjectures c281: Comparative Macaque RefSeq NC_041773.1 Suppressed",
+  "upstream_files": [
+    {
+      "original_name": "claude_c281/page_281.json",
+      "rel_path": "upstream_files/claude_c281/page_281.json",
+      "sha256": "9c4800024b437417fa21768c42c644569b9454077c95e7aeca81f5abbec40444",
+      "size_bytes": 28908
+    },
+    {
+      "original_name": "claude_c281/registry_verdicts_281.json",
+      "rel_path": "upstream_files/claude_c281/registry_verdicts_281.json",
+      "sha256": "ffb6a1550853436ad314135d62b7e86af9fcfa8b978f672213713e784b0968f1",
+      "size_bytes": 10259
+    }
+  ],
+  "upstream_url": "https://conjectures.claude.com/conjectures/c281",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= refseq_total 5)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= refseq_suppressed 1)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= refseq_replaced 1)",
+          "id": "premise_2"
+        }
+      ],
+      "goal": "(not (and (= refseq_suppressed 0) (= refseq_replaced 0)))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "dbd5bf4b4ac62db85b680e8aa2beabab950aabed9b75d7ff4df98c5bd2bc8610",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "62f5c0475ab5b8a99265fd519fa4b25d0c3b827b04128957422fd3a3838f436b",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

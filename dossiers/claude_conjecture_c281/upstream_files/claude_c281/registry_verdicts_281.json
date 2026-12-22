@@ -1,0 +1,297 @@
+{
+  "conjecture_id": "281",
+  "records": {
+    "doi": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.molcel.2006.05.018",
+        "kind": "doi",
+        "metadata": {
+          "title": "General and Specific Functions of Exonic Splicing Silencers in Splicing Control",
+          "type": "journal-article",
+          "year": 2006
+        },
+        "raw_sha256": "45e0e1eeb17f447fda17f00361deeafd427e35f12df71023bdcb1bc3dfb385aa",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-022-32821-z",
+        "kind": "doi",
+        "metadata": {
+          "title": "Genetic analyses of the electrocardiographic QT interval and its components identify additional loci and pathways",
+          "type": "journal-article",
+          "year": 2022
+        },
+        "raw_sha256": "482d5abb3c2f44f4c41f49b361359c326d662a4a465826a3d1adfa1daf623e6a",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41588-025-02087-4",
+        "kind": "doi",
+        "metadata": {
+          "title": "Large-scale genome-wide association analyses identify novel genetic loci and mechanisms in hypertrophic cardiomyopathy",
+          "type": "journal-article",
+          "year": 2025
+        },
+        "raw_sha256": "8073bf1f35847c4830615a6b9b314285314fcd824ed88f6fe1d92840c102ff2f",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1074/jbc.m406618200",
+        "kind": "doi",
+        "metadata": {
+          "title": "Impaired Ca2+ Store Functions in Skeletal and Cardiac Muscle Cells from Sarcalumenin-deficient Mice",
+          "type": "journal-article",
+          "year": 2005
+        },
+        "raw_sha256": "99eecff3a1801dd36457c1ce239ced75d3f29e673f41c9a3289e7e80dd808797",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/cvr/cvm019",
+        "kind": "doi",
+        "metadata": {
+          "title": "Sarcalumenin alleviates stress-induced cardiac dysfunction by improving Ca2+ handling of the sarcoplasmic reticulum",
+          "type": "journal-article",
+          "year": 2008
+        },
+        "raw_sha256": "785a60754117fd7a3d5ecb0c59742d638ecec8e4799c8ad1db2e1b864aa6fed8",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1101/gr.246462.118",
+        "kind": "doi",
+        "metadata": {
+          "title": "Discovery of high-confidence human protein-coding genes and exons by whole-genome PhyloCSF helps elucidate 118 GWAS loci",
+          "type": "journal-article",
+          "year": 2019
+        },
+        "raw_sha256": "ca74661d87893064b74343562b83fda3745d2cc0450421de85789a9d68d5e9b8",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1126/science.1215040",
+        "kind": "doi",
+        "metadata": {
+          "title": "A Systematic Survey of Loss-of-Function Variants in Human Protein-Coding Genes",
+          "type": "journal-article",
+          "year": 2012
+        },
+        "raw_sha256": "790e74275489bee44c1da4c7584a35ba47d6b00f5c9f584755097802cf46adb2",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1152/ajpheart.00946.2008",
+        "kind": "doi",
+        "metadata": {
+          "title": "Sarcalumenin is essential for maintaining cardiac function during endurance exercise training",
+          "type": "journal-article",
+          "year": 2009
+        },
+        "raw_sha256": "d05c4f0a8772708a9442db70bccaacadb3bf87bb4bd6161f2ad5dd904cbe270a",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1371/journal.pone.0059333",
+        "kind": "doi",
+        "metadata": {
+          "title": "Dual Role of G-runs and hnRNP F in the Regulation of a Mutation-Activated Pseudoexon in the Fibrinogen Gamma-Chain Transcript",
+          "type": "journal-article",
+          "year": 2013
+        },
+        "raw_sha256": "5dd0f9850970a1fdf451a80c7ea4081033463f4178804796589ef406b41faf17",
+        "registration_agency": "Crossref"
+      }
+    ],
+    "refseq": [
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "refseq_suppressed",
+        "identifier": "NC_041773.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "nuccore",
+          "status": "suppressed"
+        },
+        "raw_sha256": "c73424373399e6a674aa7510d70da5eaa0c7e49a18c49465fe0d69beef94ad24",
+        "registration_agency": "RefSeq"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "refseq_verified",
+        "identifier": "NC_088394.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "nuccore",
+          "status": ""
+        },
+        "raw_sha256": "c73424373399e6a674aa7510d70da5eaa0c7e49a18c49465fe0d69beef94ad24",
+        "registration_agency": "RefSeq"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "refseq_verified",
+        "identifier": "NM_001435440",
+        "kind": "refseq",
+        "metadata": {
+          "db": "nuccore",
+          "status": ""
+        },
+        "raw_sha256": "50182bc4a1adde952314dfaaa0208e41af9440984e16c9532bcd2f319f9e6f0f",
+        "registration_agency": "RefSeq"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "refseq_replaced",
+        "identifier": "XP_028697439.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "protein",
+          "status": "replaced"
+        },
+        "raw_sha256": "e70ca27a5743015271c75a0f6e2aa22e1fc6ad89ce54d604f5b8d1947555c5f3",
+        "registration_agency": "RefSeq"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "refseq_verified",
+        "identifier": "XP_073884839.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "protein",
+          "status": ""
+        },
+        "raw_sha256": "e70ca27a5743015271c75a0f6e2aa22e1fc6ad89ce54d604f5b8d1947555c5f3",
+        "registration_agency": "RefSeq"
+      }
+    ],
+    "uniprot": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB unreviewed (TrEMBL)",
+        "identifier": "I3L4D6",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB unreviewed (TrEMBL)"
+        },
+        "raw_sha256": "b40e976de12538c2f03aed03fa894799c956904d6db71ca857d9b9ca5e2fa25e",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB reviewed (Swiss-Prot)",
+        "identifier": "P13666",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB reviewed (Swiss-Prot)"
+        },
+        "raw_sha256": "dc41fe53cbcdf48bcd5d09a976372efffb2142e80b14dcf6db4242a7d182e3bf",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB reviewed (Swiss-Prot)",
+        "identifier": "Q7TQ48",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB reviewed (Swiss-Prot)"
+        },
+        "raw_sha256": "f2eda985974f37da9d127b912d4475ca5342d5e1a87914df100feb9b8a70c244",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB reviewed (Swiss-Prot)",
+        "identifier": "Q86TD4",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB reviewed (Swiss-Prot)"
+        },
+        "raw_sha256": "d38f59f55544b1d577875ce880ebddb31a6d8b20ec8c43bc26a21de8b1725892",
+        "registration_agency": "UniProt"
+      }
+    ]
+  },
+  "schema": "tri_kernel.conjecture_registry_verdicts.v1",
+  "source_sqlite": "registry_cache_v4.sqlite3",
+  "stage1_status": "conjecture",
+  "stage1_verdict": "REFUTED_DEAD_END",
+  "summary": {
+    "doi": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 9,
+      "verified": 9
+    },
+    "refseq": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 1,
+      "detail_refseq_suppressed": 1,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 1,
+      "total": 5,
+      "verified": 4
+    },
+    "uniprot": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 4,
+      "verified": 4
+    }
+  },
+  "title": "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin",
+  "undisclosed_db_alerts": [
+    {
+      "detail": "refseq_suppressed",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "NC_041773.1",
+      "kind": "refseq",
+      "metadata": {
+        "db": "nuccore",
+        "status": "suppressed"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "c73424373399e6a674aa7510d70da5eaa0c7e49a18c49465fe0d69beef94ad24",
+      "registration_agency": "RefSeq",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    }
+  ],
+  "unverified_network_alerts": []
+}

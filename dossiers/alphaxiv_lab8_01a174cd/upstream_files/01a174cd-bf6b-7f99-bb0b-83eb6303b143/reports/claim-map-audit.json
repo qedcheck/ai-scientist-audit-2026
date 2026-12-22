@@ -1,0 +1,9 @@
+{
+  "all_current_quantitative_macros_resolve": true,
+  "balanced_exact_pointer_checks": 206,
+  "quantitative_ledger_records": 359,
+  "scope": "Full source inventory with quantitative bindings and selected empirical predicates, not all-fact certification.",
+  "source_bound_prose_and_table_records": 265,
+  "status": "PASS",
+  "unrestricted_prose_and_citation_certification": false
+}

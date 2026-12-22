@@ -1,0 +1,60 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Pre-Wet-Lab Registry Hygiene Notice (Active JHU Target)",
+  "cohort": "ClaudeConjectures",
+  "finding_codes": [
+    "REFSEQ_ACCESSION_SUPPRESSED"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "26fee9f484f82646a42eec8505b0e2c486aaa9e4a0ff35408971cb8c5aef3825",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "claude_conjecture_c293",
+  "study_id": "claude_conjecture:c293",
+  "summary": "Supporting comparative tubulin link dat9 includes 1/4 RefSeq record (XP_065059052.1) marked suppressed in NCBI RefSeq (queried 2026-12-21). Core metagenomic/transcriptomic evidence is unaffected; flagged strictly as pre-wet-lab accession hygiene.",
+  "team": "anthropic",
+  "title": "Claude Conjectures c293: Suppressed Comparative RefSeq XP_065059052.1 in Supporting Link dat9",
+  "upstream_files": [
+    {
+      "original_name": "claude_c293/page_293.json",
+      "rel_path": "upstream_files/claude_c293/page_293.json",
+      "sha256": "d63c3c72c274f524e0abca57070c498614896f7160e06b6aaeacdfa7fbd8f0f2",
+      "size_bytes": 25719
+    },
+    {
+      "original_name": "claude_c293/registry_verdicts_293.json",
+      "rel_path": "upstream_files/claude_c293/registry_verdicts_293.json",
+      "sha256": "5718831ab558d643a6cc1ca758259801c4be5fb490aab224a87cd6dc0a25f1c7",
+      "size_bytes": 9936
+    }
+  ],
+  "upstream_url": "https://conjectures.claude.com/conjectures/c293",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= refseq_total 4)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= refseq_active 3)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= refseq_suppressed 1)",
+          "id": "premise_2"
+        }
+      ],
+      "goal": "(not (= refseq_active refseq_total))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "6354311f9fe72f8fa08cc2b4fe9ac79e044acc581932622633a96b8fcba84759",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "38964b3ef07a48204eb097167a3a717dbee93b5c7d8f73ea5dfee1f9fa33976a",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

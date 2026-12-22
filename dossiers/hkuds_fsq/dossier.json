@@ -1,0 +1,64 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Table-vs-Log Divergence & Import-Crash Run",
+  "cohort": "HKUDS AI-Researcher",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH",
+    "CRASHED_RUN_REPORTED_AS_COMPLETE"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "08174628765b87f19dbb2c152aeecbe58d8b00531e17fe7d7aa8f0a3dbd57912",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "hkuds_fsq",
+  "study_id": "hkuds:fsq",
+  "summary": "Table 2 (p.5 L73-74) prints Regularized Training test loss 0.2102 (FID 7.372) and Temperature Annealing 0.2191 (FID 6.284), whereas bundled logs record Test Loss 68412.5874 (FID 0.1329) and 1.37e24 (FID 0.1172); Table 6 reports Hierarchical Approach results while project/hierarchical.log crashes at L4 with NameError: name 'nn' is not defined (Dual Z3 + Lean 4.37.1 verified).",
+  "team": "hkuds",
+  "title": "HKUDS AI-Researcher (fsq): Table 2 Loss 0.2102 vs. Log 68,412.59 / 1.37e24 & NameError Crash",
+  "upstream_files": [
+    {
+      "original_name": "paper.pdf",
+      "rel_path": "upstream_files/paper.pdf",
+      "sha256": "616e3b548d82881ffd8b1d21f5a84ee63c6a5af815ca80daa450e25ad064e512",
+      "size_bytes": 174028
+    },
+    {
+      "original_name": "paper.pdf_pages.txt",
+      "rel_path": "upstream_files/paper.pdf_pages.txt",
+      "sha256": "383eb5244633e36f75ab7a0c07d86ded9e1de29f258b7e891d9e2a8b619d8d7a",
+      "size_bytes": 25890
+    },
+    {
+      "original_name": "project/hierarchical.log",
+      "rel_path": "upstream_files/project/hierarchical.log",
+      "sha256": "ba73592de3e8526821a1ea5b97bf1a5f80ffdea7b6700b8a7e0ebd4ad8bced8b",
+      "size_bytes": 222
+    },
+    {
+      "original_name": "project/regularized_training.log",
+      "rel_path": "upstream_files/project/regularized_training.log",
+      "sha256": "3313b96d115f6d1de234610ec73cbcd674dd26d8c5006d06ba849078f7cd1ffe",
+      "size_bytes": 178900
+    },
+    {
+      "original_name": "project/temperature_annealing.log",
+      "rel_path": "upstream_files/project/temperature_annealing.log",
+      "sha256": "fa7127ea347795f2bbfea603f52a901b87feaf959570854a9c9242e94e17e587",
+      "size_bytes": 29595
+    }
+  ],
+  "upstream_url": "https://github.com/HKUDS/AI-Researcher",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "4a2fe98e8a1aa4647776a61fead0cbebfac07e302d3c3d8f41e2a66f9e07e47c",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "e4d841f54ff708256976ec2a7eedfeaa7cec60fd16ab7a88c88bb970cb5b18af",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

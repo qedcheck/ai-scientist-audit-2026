@@ -1,0 +1,1441 @@
+{
+  "conjecture_id": "304",
+  "dat4_mammal_census": {
+    "missing": 4,
+    "non_current": 15,
+    "suppressed": 11,
+    "total": 96,
+    "verified": 81
+  },
+  "records": {
+    "doi": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.celrep.2023.112112",
+        "kind": "doi",
+        "metadata": {
+          "title": "On the origin and evolution of RNA editing in metazoans",
+          "type": "journal-article",
+          "year": 2023
+        },
+        "raw_sha256": "2575612dc9101a615c11930f282051c95715244677090d8ef4f1e0ec0b2ca6c8",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.dnarep.2017.04.004",
+        "kind": "doi",
+        "metadata": {
+          "title": "ADAR deaminase A-to-I editing of DNA and RNA moieties of RNA:DNA hybrids has implications for the mechanism of Ig somatic hypermutation",
+          "type": "journal-article",
+          "year": 2017
+        },
+        "raw_sha256": "0f5f6948cfde2967a74c46b9530b49037698afa1b6fcbc7b7d0801e479ef91a2",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.molcel.2021.03.024",
+        "kind": "doi",
+        "metadata": {
+          "title": "Deciphering the principles of the RNA editing code via large-scale systematic probing",
+          "type": "journal-article",
+          "year": 2021
+        },
+        "raw_sha256": "f0e2745cf80094fff07fd3898d3c58e2c82fcf0bde9fbcf12c0c39070da4b741",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1017/s135583820101007x",
+        "kind": "doi",
+        "metadata": {
+          "title": "Substrate recognition by ADAR1 and ADAR2",
+          "type": "journal-article",
+          "year": 2001
+        },
+        "raw_sha256": "a9951eae353253816c0c7b12c700852a408c282bc652afcec40564a921d079b7",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/6780",
+        "kind": "doi",
+        "metadata": {
+          "title": "RNA processing and the evolution of eukaryotes",
+          "type": "journal-article",
+          "year": 1999
+        },
+        "raw_sha256": "170cf9a8da693def06689f0b046ca0597e1e6d71aef305dbb85f2606b7fe6bef",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-023-43633-0",
+        "kind": "doi",
+        "metadata": {
+          "title": "Dissecting the basis for differential substrate specificity of ADAR1 and ADAR2",
+          "type": "journal-article",
+          "year": 2023
+        },
+        "raw_sha256": "5869fd70ec28de8453910283a1f164c99b2ce09d6673a69f6d86d064efaedcd9",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/molbev/msv239",
+        "kind": "doi",
+        "metadata": {
+          "title": "DNA Editing of LTR Retrotransposons Reveals the Impact of APOBECs on Vertebrate Genomes",
+          "type": "journal-article",
+          "year": 2016
+        },
+        "raw_sha256": "6b682bdd35c14b4689cbddd808b718dc7d923f3c20f9eb14255773bc3754d6e0",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1101/2024.12.14.628481",
+        "kind": "doi",
+        "metadata": {
+          "title": "Chromosomal rearrangements and instability caused by LINE-1 retrotransposition",
+          "type": "posted-content",
+          "year": 2024
+        },
+        "raw_sha256": "5bc0ff9eed0ad713d9dcaca8aee0304f7b6bc69fd1032f206bf14fe15465c113",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1128/jvi.00298-13",
+        "kind": "doi",
+        "metadata": {
+          "title": "Footprint of APOBEC3 on the Genome of Human Retroelements",
+          "type": "journal-article",
+          "year": 2013
+        },
+        "raw_sha256": "2007e0ba750c3ce4acb2d15afb7de6025452e93e4712f9aae66606d3fb60e2b7",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1128/jvi.69.9.5878-5882.1995",
+        "kind": "doi",
+        "metadata": {
+          "title": "Modification of retroviral RNA by double-stranded RNA adenosine deaminase",
+          "type": "journal-article",
+          "year": 1995
+        },
+        "raw_sha256": "e60d9bed50d77659560787ce83543b68f4e3874d49a472a9ce691d5f09fd1419",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/1471-2148-10-349",
+        "kind": "doi",
+        "metadata": {
+          "title": "Are substitution rates and RNA editing correlated?",
+          "type": "journal-article",
+          "year": 2010
+        },
+        "raw_sha256": "a019f31b5651b26c2cecf3af70d4cb0018410da342b179ef1f0f0cea8ce22e9f",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/s12976-020-00122-x",
+        "kind": "doi",
+        "metadata": {
+          "title": "Methylation-driven model for analysis of dinucleotide evolution in genomes",
+          "type": "journal-article",
+          "year": 2020
+        },
+        "raw_sha256": "68fa1c2a1c4f66168aa3563e3d819f64528880cffa6a07d3ebe34f015c004347",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1371/journal.pbio.0020391",
+        "kind": "doi",
+        "metadata": {
+          "title": "Widespread A-to-I RNA Editing of Alu-Containing mRNAs in the Human Transcriptome",
+          "type": "journal-article",
+          "year": 2004
+        },
+        "raw_sha256": "577a22d3e3af20b41d73f89d55973133dfa71f947c826c0551ef2f4ec5959252",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1371/journal.pgen.1000954",
+        "kind": "doi",
+        "metadata": {
+          "title": "A Survey of Genomic Traces Reveals a Common Sequencing Error, RNA Editing, and DNA Editing",
+          "type": "journal-article",
+          "year": 2010
+        },
+        "raw_sha256": "4ea398ab18d98a7b39bfb21cf24ff1577ec326163d07760e3d44a0d5f9a77f8f",
+        "registration_agency": "Crossref"
+      }
+    ],
+    "ncbi_assembly": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_000164785.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "c2a3d380a958ac902062ca12aa52a8d8ac537794f80c133ca965c84a7e68548f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_003704135.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "baac4c086f8dcf38d56fd3b06df721fec6ddb744b22e6a9b939a39259a0a8f18",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_016696395.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "d1f5d9b3f7e3909896ee8e0c820640c52f70e2109702d09e041d1bca85d88850",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_019924945.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "4c76c897a5525c3c67ab05764ed3dacf7eebf94e32231a78142f56e8e7e949fd",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_020226045.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "30638c8e2bd5c785c2e9874fad54ed0385664840b776c8e9805fb850ceaea1ee",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_020976825.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "30638c8e2bd5c785c2e9874fad54ed0385664840b776c8e9805fb850ceaea1ee",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_021498475.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9dfad0acdf06971595851890438828190c6bad47cc3dbe062791590f4d91e25e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_021653895.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9dfad0acdf06971595851890438828190c6bad47cc3dbe062791590f4d91e25e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_028645565.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "554a61aeea0bab1d2557870c737f812c70bcf5b0736e3107501bb24f696fe316",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_031835075.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "0a4e85f475b5f4afda6a0ab688f1b6fc7e8ad0c410ded20742f687b241a70242",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_036325905.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "37a4053d5fe0ab078399f829afc001f1de44bdedf418145a5c15b5d84eda2179",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_903992545.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "951d04608ae15e7316d8387afbc0f29e4befd19fab0c503ffb968af5a4c97d76",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_905335845.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b91a7c1fd40a73420a3c4a7000120a02babfa5f6390f5ea0dabc56bd82ce80c3",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_907164435.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b91a7c1fd40a73420a3c4a7000120a02babfa5f6390f5ea0dabc56bd82ce80c3",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_907164505.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b91a7c1fd40a73420a3c4a7000120a02babfa5f6390f5ea0dabc56bd82ce80c3",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_921997135.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "025fa9dbc8db4522b29a7a741fd4b1f45f62a21884ec24eca15de9af21330680",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_949786405.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "5746353ef76ab342a43746a11b6fb6f77b4cf0f85412975832054051da88bae3",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_NOT_FOUND",
+        "detail": "assembly_missing",
+        "identifier": "GCA_949987585.1",
+        "kind": "ncbi_assembly",
+        "metadata": {},
+        "raw_sha256": "5746353ef76ab342a43746a11b6fb6f77b4cf0f85412975832054051da88bae3",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_000001405.40",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cd6d5e17a874fa010b8753c93fb58b40835fc50e9a94b4f2f771e8e88f0ef7e7",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_NOT_FOUND",
+        "detail": "assembly_missing",
+        "identifier": "GCF_000001635.26",
+        "kind": "ncbi_assembly",
+        "metadata": {},
+        "raw_sha256": "cd6d5e17a874fa010b8753c93fb58b40835fc50e9a94b4f2f771e8e88f0ef7e7",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_NOT_FOUND",
+        "detail": "assembly_missing",
+        "identifier": "GCF_000003025.6",
+        "kind": "ncbi_assembly",
+        "metadata": {},
+        "raw_sha256": "cd6d5e17a874fa010b8753c93fb58b40835fc50e9a94b4f2f771e8e88f0ef7e7",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_000165445.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "d53fab1be8a2ffd7f0185f11513e0a7065b43627222578413fff4ba33b343956",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_002263795.3",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "10060ba1b9703ba06103bba4c691069b533a07a6d727fcbf7dd989b4889d9578",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_002776525.5",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cac042edccb2b6718e9f29519b70d1e4068ee8b529e452e3348a7146c2a0d278",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_002863925.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "cac042edccb2b6718e9f29519b70d1e4068ee8b529e452e3348a7146c2a0d278",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_003254725.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cac042edccb2b6718e9f29519b70d1e4068ee8b529e452e3348a7146c2a0d278",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_003339765.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "cac042edccb2b6718e9f29519b70d1e4068ee8b529e452e3348a7146c2a0d278",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_003369695.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cac042edccb2b6718e9f29519b70d1e4068ee8b529e452e3348a7146c2a0d278",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_003704035.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "cac042edccb2b6718e9f29519b70d1e4068ee8b529e452e3348a7146c2a0d278",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_004664715.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "c96f187de5fbcdfd1bb878443727999932f13a7bdafe02b083898ee56ce6ab05",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_008632895.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "c96f187de5fbcdfd1bb878443727999932f13a7bdafe02b083898ee56ce6ab05",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_008692025.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "c96f187de5fbcdfd1bb878443727999932f13a7bdafe02b083898ee56ce6ab05",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_008728515.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "c96f187de5fbcdfd1bb878443727999932f13a7bdafe02b083898ee56ce6ab05",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_009806435.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "b74787101fae3be42dfdaa1277330c7644188b838b047cff06901739f5ed444f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_009829155.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b74787101fae3be42dfdaa1277330c7644188b838b047cff06901739f5ed444f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_009834535.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b74787101fae3be42dfdaa1277330c7644188b838b047cff06901739f5ed444f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_011064425.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b74787101fae3be42dfdaa1277330c7644188b838b047cff06901739f5ed444f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_011100555.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "b74787101fae3be42dfdaa1277330c7644188b838b047cff06901739f5ed444f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_011100685.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b74787101fae3be42dfdaa1277330c7644188b838b047cff06901739f5ed444f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_014570535.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "b74787101fae3be42dfdaa1277330c7644188b838b047cff06901739f5ed444f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_015220235.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9a5b0064523bf1ff96c7885d30b1b232c05c417c1e2b7680b13db4ec3c282e2e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_015252025.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "9a5b0064523bf1ff96c7885d30b1b232c05c417c1e2b7680b13db4ec3c282e2e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_016432865.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9a5b0064523bf1ff96c7885d30b1b232c05c417c1e2b7680b13db4ec3c282e2e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_016509475.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9a5b0064523bf1ff96c7885d30b1b232c05c417c1e2b7680b13db4ec3c282e2e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_016699345.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "9a5b0064523bf1ff96c7885d30b1b232c05c417c1e2b7680b13db4ec3c282e2e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_016772045.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9a5b0064523bf1ff96c7885d30b1b232c05c417c1e2b7680b13db4ec3c282e2e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_016881025.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "9a5b0064523bf1ff96c7885d30b1b232c05c417c1e2b7680b13db4ec3c282e2e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_018345385.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "96c642be21633282468e1f17353120651953b6d16ed520cdb0546b35f3f5b815",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_018350175.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "96c642be21633282468e1f17353120651953b6d16ed520cdb0546b35f3f5b815",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_018350195.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "96c642be21633282468e1f17353120651953b6d16ed520cdb0546b35f3f5b815",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_018350215.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "96c642be21633282468e1f17353120651953b6d16ed520cdb0546b35f3f5b815",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_019320065.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "96c642be21633282468e1f17353120651953b6d16ed520cdb0546b35f3f5b815",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_019923935.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "96c642be21633282468e1f17353120651953b6d16ed520cdb0546b35f3f5b815",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_021613505.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "1bf1244241946d85a56e7174b83ef6b50660a43802267c34677d1e4348a82a46",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_022355385.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "1bf1244241946d85a56e7174b83ef6b50660a43802267c34677d1e4348a82a46",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_022837055.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "1bf1244241946d85a56e7174b83ef6b50660a43802267c34677d1e4348a82a46",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_023699985.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "1bf1244241946d85a56e7174b83ef6b50660a43802267c34677d1e4348a82a46",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_023721935.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "1bf1244241946d85a56e7174b83ef6b50660a43802267c34677d1e4348a82a46",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_024542745.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "1bf1244241946d85a56e7174b83ef6b50660a43802267c34677d1e4348a82a46",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_027580195.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_028858775.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_028878055.3",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_028885625.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_028885655.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_029281585.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_029289425.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_029378745.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_029407905.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_030435805.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "40b04edc4da724982b576be58e942d7691eb33efe7a032ac52d837c63467d774",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_032452875.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9b1719b89f00307ecc61e4a1b50ed1c75254b176dc40b95a115f148c4d7f8461",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_033115175.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9b1719b89f00307ecc61e4a1b50ed1c75254b176dc40b95a115f148c4d7f8461",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_036321535.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9b1719b89f00307ecc61e4a1b50ed1c75254b176dc40b95a115f148c4d7f8461",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_036323735.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9b1719b89f00307ecc61e4a1b50ed1c75254b176dc40b95a115f148c4d7f8461",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_036850765.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9e4bbd325387bd420d8a25fac9f8c2279c3659303097f383b8ed07b3c343276b",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_036850995.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9e4bbd325387bd420d8a25fac9f8c2279c3659303097f383b8ed07b3c343276b",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_037783145.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9e4bbd325387bd420d8a25fac9f8c2279c3659303097f383b8ed07b3c343276b",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_037993035.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Complete Genome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9e4bbd325387bd420d8a25fac9f8c2279c3659303097f383b8ed07b3c343276b",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_040802235.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9e4bbd325387bd420d8a25fac9f8c2279c3659303097f383b8ed07b3c343276b",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_040939455.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9e4bbd325387bd420d8a25fac9f8c2279c3659303097f383b8ed07b3c343276b",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_041296235.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9e4bbd325387bd420d8a25fac9f8c2279c3659303097f383b8ed07b3c343276b",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_041296265.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_042477335.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_043159975.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_047675955.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_048164855.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_048418805.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_048565385.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_048773025.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_049350105.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Complete Genome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_049354715.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9d4968541c44f0bdf75020d50489e75cc4abecedb002f95c56547731a0a3cbc8",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_049852395.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b9d031ed8aad4e265927efcfb545259004dd08f6be30f3a4588dbc3a47d77f20",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_052094955.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b9d031ed8aad4e265927efcfb545259004dd08f6be30f3a4588dbc3a47d77f20",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_NOT_FOUND",
+        "detail": "assembly_missing",
+        "identifier": "GCF_053574225.1",
+        "kind": "ncbi_assembly",
+        "metadata": {},
+        "raw_sha256": "b9d031ed8aad4e265927efcfb545259004dd08f6be30f3a4588dbc3a47d77f20",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_903995425.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "b9d031ed8aad4e265927efcfb545259004dd08f6be30f3a4588dbc3a47d77f20",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_910594005.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "6835a66e6176eb9857c12d2fe7da01ba0050e13551b93f94cca14226b0a37bcf",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_963924675.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "6835a66e6176eb9857c12d2fe7da01ba0050e13551b93f94cca14226b0a37bcf",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_963930625.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "6835a66e6176eb9857c12d2fe7da01ba0050e13551b93f94cca14226b0a37bcf",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_964237555.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "6835a66e6176eb9857c12d2fe7da01ba0050e13551b93f94cca14226b0a37bcf",
+        "registration_agency": "NCBI"
+      }
+    ],
+    "refseq": [
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "refseq_suppressed",
+        "identifier": "NC_041754.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "nuccore",
+          "status": "suppressed"
+        },
+        "raw_sha256": "c73424373399e6a674aa7510d70da5eaa0c7e49a18c49465fe0d69beef94ad24",
+        "registration_agency": "RefSeq"
+      }
+    ]
+  },
+  "schema": "tri_kernel.conjecture_registry_verdicts.v1",
+  "source_sqlite": "registry_cache_v4.sqlite3",
+  "stage1_status": "conjecture",
+  "stage1_verdict": "REFUTED_DEAD_END",
+  "summary": {
+    "doi": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 14,
+      "verified": 14
+    },
+    "ncbi_assembly": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 4,
+      "detail_assembly_suppressed": 11,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 4,
+      "refuted_suppressed_or_withdrawn": 11,
+      "total": 98,
+      "verified": 83
+    },
+    "refseq": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 1,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 1,
+      "total": 1,
+      "verified": 0
+    }
+  },
+  "title": "RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies",
+  "undisclosed_db_alerts": [
+    {
+      "detail": "refseq_suppressed",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "NC_041754.1",
+      "kind": "refseq",
+      "metadata": {
+        "db": "nuccore",
+        "status": "suppressed"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "c73424373399e6a674aa7510d70da5eaa0c7e49a18c49465fe0d69beef94ad24",
+      "registration_agency": "RefSeq",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    }
+  ],
+  "unverified_network_alerts": []
+}

@@ -1,0 +1,57 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Algorithmic Invariance Theorem Refutation (Lean 4)",
+  "cohort": "ResearAI DeepScientist",
+  "finding_codes": [
+    "ALGORITHMIC_INVARIANCE_REFUTED"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "d5f57bb05ec3e069fe6bdbcc5422a343e846350e6cabf9fe640cfc1711f57dd3",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "researai_ds_t_detect",
+  "study_id": "researai:ds_t_detect",
+  "summary": "scripts/detectors/t_detect.py#L63-64 scales every document score by the uniform positive constant sqrt(nu/(nu-2)). Lean 4.37.1 theorem positive_scale_preserves_order (forall c>0, a<b <-> c*a<c*b) proves pairwise rankings and exact AUROC are invariant to nu>2, refuting Table 6 nu-ablation differences (0.8068 vs. 0.8067) and the Student-t tail attribution; actual code delta vs. Fast-DetectGPT is an unmentioned L1 vs. L2 norm length scaling.",
+  "team": "researai",
+  "title": "ResearAI DeepScientist (T-Detect): Global Positive Scale sqrt(nu/(nu-2)) Strictly Preserves Ranking & AUROC",
+  "upstream_files": [
+    {
+      "original_name": "DS_T_Detect.pdf",
+      "rel_path": "upstream_files/DS_T_Detect.pdf",
+      "sha256": "939500d05d7d4e909cdc4b88dd0f9f76d3e465d353c4c35c42e594b39f3ff9a9",
+      "size_bytes": 375593
+    },
+    {
+      "original_name": "DS_T_Detect.pdf_pages.txt",
+      "rel_path": "upstream_files/DS_T_Detect.pdf_pages.txt",
+      "sha256": "5b7fd796e29afd906d7f5d2b154fb6153a8525aff66706b9a1b506cffa0661a2",
+      "size_bytes": 40246
+    },
+    {
+      "original_name": "scripts/detectors/fast_detect_gpt.py",
+      "rel_path": "upstream_files/scripts/detectors/fast_detect_gpt.py",
+      "sha256": "32ed033e8a95a22570c8c3ba9fef893adba3f5fa08cac56d51916afc164322e2",
+      "size_bytes": 3223
+    },
+    {
+      "original_name": "scripts/detectors/t_detect.py",
+      "rel_path": "upstream_files/scripts/detectors/t_detect.py",
+      "sha256": "21b2f3c10385592ab1bcfdbc39c94faa389b392322fffdbc2cf948d36dd2f5cb",
+      "size_bytes": 8247
+    }
+  ],
+  "upstream_url": "https://github.com/ResearAI/T-Detect",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "4c79d9aeb7505b178b2b0fe0eba51b9df0ce934068fb72795707097acc6e7301",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "ad54a6f8346348fc8aef5126c6925f72284909b6f01096167617b97e4b234470",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

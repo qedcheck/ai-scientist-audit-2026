@@ -1,0 +1,7 @@
+(declare-const refseq_active Int)
+(declare-const refseq_suppressed Int)
+(declare-const refseq_total Int)
+(assert (= refseq_total 4))
+(assert (= refseq_active 3))
+(assert (= refseq_suppressed 1))
+(check-sat)

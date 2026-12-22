@@ -1,0 +1,52 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Figure-vs-Table Contradiction & Template Leak",
+  "cohort": "ScientistOne",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH",
+    "UNREPLACED_TEMPLATE_PLACEHOLDER"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "7ce3dcd080b651341d2db4c9c182b3ff8b6fa0190ec1594fee9537bfacee9383",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "scientist_one_prism_seed1",
+  "study_id": "scientist_one:prism-seed1",
+  "summary": "Figure 2 caption (p.7 L1-2) claims the highest score of 0.95 outperforming evolutionary baselines, whereas higher-is-better Table 1 (p.7 L4-11) reports Ours = 26.26 strictly below AdaEvolve (26.30) and EvoX (30.52); Section 3.3 (p.5 L22) retains unreplaced placeholder try_pack( MASK33 ) vs. def try_pack(lambda_val) in code (Dual Z3 + Lean 4.37.1 verified).",
+  "team": "google_cloud",
+  "title": "Google Cloud ScientistOne (prism-seed1): Fig. 2 Highest Score 0.95 vs. Table 1 26.26 (Below Baselines) + MASK33",
+  "upstream_files": [
+    {
+      "original_name": "generated-papers/adrs/prism-seed1.pdf",
+      "rel_path": "upstream_files/generated-papers/adrs/prism-seed1.pdf",
+      "sha256": "1f40d3242ce715b0068eee9e01ad5824cf62bc3fec0c1b4bf90b87d7f8f62132",
+      "size_bytes": 2781758
+    },
+    {
+      "original_name": "generated-papers/adrs/prism-seed1.pdf_pages.txt",
+      "rel_path": "upstream_files/generated-papers/adrs/prism-seed1.pdf_pages.txt",
+      "sha256": "0e9f0d97f10b8fc6a32679f57a73065ea5fcd38e59520eddcd65f72de82afb94",
+      "size_bytes": 37851
+    },
+    {
+      "original_name": "solution-code/adrs/prism-seed1.py",
+      "rel_path": "upstream_files/solution-code/adrs/prism-seed1.py",
+      "sha256": "5d4a09f5c975fbac6af06e0175682ff46fc9c905b84b818fc2a1b5466b6cf6a4",
+      "size_bytes": 8139
+    }
+  ],
+  "upstream_url": "https://arxiv.org/abs/2605.26340",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "7a48b71aa9dcac5fcec5c748797220f36f4365511d79921cb61184e5d6c15d57",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "ba8dd7e02c44dc887c0ef2021ebbfb408f04d15fd41a32fcc3a0afaf278ba011",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

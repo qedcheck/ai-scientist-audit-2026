@@ -1,0 +1,64 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Unimplemented Modality, Resolution Drift & Inverted Ablation",
+  "cohort": "ScientistOne",
+  "finding_codes": [
+    "MECHANISM_UNREACHABLE_FROM_ENTRYPOINT",
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "1105a70c7e77b130775ba9e3e339671c3024525cd7d5efda079a4126e5f931aa",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "scientist_one_3d_object_detection",
+  "study_id": "scientist_one:3d-object-detection-for-autonomous-vehicles",
+  "summary": "Algorithm 1 specifies multi-modal camera input ImageBackbone(I) and 128x128 HSC-PE BEV features. Companion solver/main.py loads 0 camera images (LIDAR_TOP only at 512x512, 43 channels, NUM_CLASSES=9), and Table 2 + ablation_results.json record full HSC-PE (0.17634) strictly below the raw_map_pe ablation (0.17657, higher-is-better; Dual Z3 + Lean 4.37.1 verified).",
+  "team": "google_cloud",
+  "title": "Google Cloud ScientistOne (3D Object Detection): 0 Camera Images Loaded & Full Model Below Raw-Map Ablation",
+  "upstream_files": [
+    {
+      "original_name": "generated-papers/mle/3d-object-detection-for-autonomous-vehicles.pdf",
+      "rel_path": "upstream_files/generated-papers/mle/3d-object-detection-for-autonomous-vehicles.pdf",
+      "sha256": "079b7bd3bfbff4814bd0a4bac8c8d89e7ea03741f92b34ebb53dd3963c5d5223",
+      "size_bytes": 4168671
+    },
+    {
+      "original_name": "generated-papers/mle/3d-object-detection-for-autonomous-vehicles.pdf_pages.txt",
+      "rel_path": "upstream_files/generated-papers/mle/3d-object-detection-for-autonomous-vehicles.pdf_pages.txt",
+      "sha256": "2ac821c0fe811848e7edb1db65c9942b68aeeb7284a8cb7298008ed39da98d3e",
+      "size_bytes": 33623
+    },
+    {
+      "original_name": "solution-code/mle/3d-object-detection/ablation/ablation_results.json",
+      "rel_path": "upstream_files/solution-code/mle/3d-object-detection/ablation/ablation_results.json",
+      "sha256": "072a74d27ab065607b9ec4614840c3c3698af8d89f018afaba840997c7638e71",
+      "size_bytes": 4257
+    },
+    {
+      "original_name": "solution-code/mle/3d-object-detection/evaluation_metrics.json",
+      "rel_path": "upstream_files/solution-code/mle/3d-object-detection/evaluation_metrics.json",
+      "sha256": "f29a78343f6e2bfa5f1aabc34dc22b2381e5af70dfdb9fc68584861df27094e9",
+      "size_bytes": 730
+    },
+    {
+      "original_name": "solution-code/mle/3d-object-detection/search_artifacts/solver/main.py",
+      "rel_path": "upstream_files/solution-code/mle/3d-object-detection/search_artifacts/solver/main.py",
+      "sha256": "a9847a633d44f7b089f4c696abf4c4d2538b0f004599585ac6369c54b314b28d",
+      "size_bytes": 17618
+    }
+  ],
+  "upstream_url": "https://arxiv.org/abs/2605.26340",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "73830b6fd41b0a3d490712e4b64cea7331a76bd31cb9ee1dd1419f95d2414442",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "976d7830d57ae1cf334da895f820ba00ca3a77c707b019736597ea7b529fdc18",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

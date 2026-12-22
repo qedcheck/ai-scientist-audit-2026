@@ -1,0 +1,78 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Cross-Run Splicing & SEM/N",
+  "cohort": "Sakana",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH",
+    "SEM_DIVIDED_BY_N_NOT_SQRT_N"
+  ],
+  "lean4_kernel_proved": false,
+  "lean4_proof": null,
+  "lean4_proof_sha256": null,
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "sakana_v1_layerwise_lr_grokking",
+  "study_id": "sakana_v1:layerwise_lr_grokking",
+  "summary": "Table 1 combines Run 3 accuracy (0.9995) with Run 4 loss (0.0106) and steps (5270.0) into a single row, Table 2 places division-task metrics into a permutation ablation row, and experiment.py#L407 divides std by N.",
+  "team": "sakana",
+  "title": "Sakana AI-Scientist (layerwise_lr_grokking): Run-3/Run-4 Spliced Table Row & SEM/N",
+  "upstream_files": [
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/run_4.py",
+      "rel_path": "upstream_files/run_4.py",
+      "sha256": "9ca76af3efcc763dc9e9d90eb2914ebbc0664f4d1d522e33b61539e0aa0767d8",
+      "size_bytes": 13549
+    },
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/layerwise_lr_grokking.pdf",
+      "rel_path": "upstream_files/layerwise_lr_grokking.pdf",
+      "sha256": "67d6031279d8fd6e60de302b03c297f144439ed62feee7f7c43ccf9df31314e4",
+      "size_bytes": 1228924
+    },
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/layerwise_lr_grokking.pdf_pages.txt",
+      "rel_path": "upstream_files/layerwise_lr_grokking.pdf_pages.txt",
+      "sha256": "8c8d87043dbe295561a3860826b0b56d9ca2a739d4a832f6db486d48c91bf3da",
+      "size_bytes": 29830
+    },
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/run_1.py",
+      "rel_path": "upstream_files/run_1.py",
+      "sha256": "b032c9fbbcd0c60743ab873a4ee8f5c480030c454271a48fbf0d54f7e299c4d3",
+      "size_bytes": 13549
+    },
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/run_2.py",
+      "rel_path": "upstream_files/run_2.py",
+      "sha256": "f6f25c1d3b975eaf8c3a158b6abe452cf393036f2ce98aff5f64c1858229dc91",
+      "size_bytes": 13549
+    },
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/run_3.py",
+      "rel_path": "upstream_files/run_3.py",
+      "sha256": "96a1b59e8cbdfdd76c593a76abc8b61414ab13c890a3660b1563764cbf60f448",
+      "size_bytes": 13551
+    },
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/run_3/final_info.json",
+      "rel_path": "upstream_files/run_3/final_info.json",
+      "sha256": "464744890ccf2309b0daeb3a2be5eae6572bba91ecf784aeb610f76159b1a597",
+      "size_bytes": 3004
+    },
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/run_4.py",
+      "rel_path": "upstream_files/dup_8_run_4.py",
+      "sha256": "9ca76af3efcc763dc9e9d90eb2914ebbc0664f4d1d522e33b61539e0aa0767d8",
+      "size_bytes": 13549
+    },
+    {
+      "original_name": "sakana_v1_layerwise_lr_grokking/example_papers/layerwise_lr_grokking/run_4/final_info.json",
+      "rel_path": "upstream_files/run_4/final_info.json",
+      "sha256": "a09722c7806daa4618ca5c84b40bbca44e26d4dd56c40a91221d0ea23fa3887a",
+      "size_bytes": 3008
+    }
+  ],
+  "upstream_url": "https://github.com/SakanaAI/AI-Scientist",
+  "z3_proofs": [],
+  "z3_two_phase_proved": false
+}

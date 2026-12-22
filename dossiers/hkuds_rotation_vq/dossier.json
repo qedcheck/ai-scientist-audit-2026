@@ -1,0 +1,63 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Cross-Scale Duplicated Table Rows vs. Actual JSON",
+  "cohort": "HKUDS AI-Researcher",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "fa181b542abafea05a0efa62644f7252b848982f62a5bd3987515934ced1a6e4",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "hkuds_rotation_vq",
+  "study_id": "hkuds:rotation_vq",
+  "summary": "Table 2 (p.5 L66-69) prints identical values 0.0451 / 0.0077 / 0.0262 / 317.6 for Final Small, Large, and X-Large (copied from k_dim=1024 final_results.json), whereas bundled model_size_small/experiment_results.json (k_dim=256) records loss=0.055467 and perplexity=195.9646 with no Large/X-Large result directories (Table 3 beta ablation matches JSON; Dual Z3 + Lean 4.37.1 verified).",
+  "team": "hkuds",
+  "title": "HKUDS AI-Researcher (rotation_vq): Identical 0.0451/317.6 Across Small/Large/X-Large vs. Small 0.0555/195.96",
+  "upstream_files": [
+    {
+      "original_name": "paper.pdf",
+      "rel_path": "upstream_files/paper.pdf",
+      "sha256": "a3423ce10449accba4ba214457045db7c07d0d027feec5ec0934b2a0e85aaab7",
+      "size_bytes": 578899
+    },
+    {
+      "original_name": "paper.pdf_pages.txt",
+      "rel_path": "upstream_files/paper.pdf_pages.txt",
+      "sha256": "c128f45e0d7c98155b3badde3547fe2f6186ab203564c340ecb99c0f9ada80b9",
+      "size_bytes": 28253
+    },
+    {
+      "original_name": "project/model/vqvae.py",
+      "rel_path": "upstream_files/project/model/vqvae.py",
+      "sha256": "c2997864880d4d6766c963c9566312266b95f46943b6d1398832ba00a12adb45",
+      "size_bytes": 7579
+    },
+    {
+      "original_name": "project/results/final_experiment/final_results.json",
+      "rel_path": "upstream_files/project/results/final_experiment/final_results.json",
+      "sha256": "fd7c691e0ff621defa2109f97e57e974dc81799782143b7fa59c490051458edf",
+      "size_bytes": 68071
+    },
+    {
+      "original_name": "project/results/model_size_small/experiment_results.json",
+      "rel_path": "upstream_files/project/results/model_size_small/experiment_results.json",
+      "sha256": "c32a5205805ab88cd0c604bdc29763464a97220d0d1077f6ae84af1a2b79c96d",
+      "size_bytes": 34053
+    }
+  ],
+  "upstream_url": "https://github.com/HKUDS/AI-Researcher",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "8de8c2ffbc06d7d2fb53523e7cb782c692fc4ed9d9253d0a2e0bdd7eedf57f7f",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "e9ee09be0bf9689601fc3ad3861d870cdb18b735a7bec2235873c6697ccb9bb3",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

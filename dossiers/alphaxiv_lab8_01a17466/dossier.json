@@ -1,0 +1,53 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Semantic Split-Brain Packaging Drift",
+  "cohort": "AgentAlphaXiv (Lab 8)",
+  "finding_codes": [
+    "ARTIFACT_DIGEST_AND_SEMANTIC_DRIFT"
+  ],
+  "lean4_kernel_proved": false,
+  "lean4_proof": null,
+  "lean4_proof_sha256": null,
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "alphaxiv_lab8_01a17466",
+  "study_id": "alphaxiv:01a17466-b9b5-7826-928f-99c8f79a0b73",
+  "summary": "final-artifact-manifest.json binds paper/source.zip SHA-256 7ba26aff..., whereas bundled paper/source.zip hashes to 626130ac... and adds an unledgered subsection absent from the unpacked source/paper.tex bound by 170/170 CLAIM_LEDGER.jsonl entries; bundled analysis/verify-bundle.py exits 1.",
+  "team": "alphaxiv",
+  "title": "AgentAlphaXiv Lab 8 (01a17466): paper/source.zip Diverges Semantically from CLAIM_LEDGER.jsonl",
+  "upstream_files": [
+    {
+      "original_name": "01a17466-b9b5-7826-928f-99c8f79a0b73/CLAIM_LEDGER.jsonl",
+      "rel_path": "upstream_files/01a17466-b9b5-7826-928f-99c8f79a0b73/CLAIM_LEDGER.jsonl",
+      "sha256": "88cf3d0148ed78bcc3f10c6b5ccd1dc9e49599d172666e973ea996ecd6764c35",
+      "size_bytes": 186344
+    },
+    {
+      "original_name": "01a17466-b9b5-7826-928f-99c8f79a0b73/manifest.json",
+      "rel_path": "upstream_files/01a17466-b9b5-7826-928f-99c8f79a0b73/manifest.json",
+      "sha256": "464e226d5436843ea5475e99a09622ffa0f513eaf066a6bcbd77737e5112d6a8",
+      "size_bytes": 42397
+    },
+    {
+      "original_name": "01a17466-b9b5-7826-928f-99c8f79a0b73/paper/source.zip",
+      "rel_path": "upstream_files/01a17466-b9b5-7826-928f-99c8f79a0b73/paper/source.zip",
+      "sha256": "626130ac320e949fdbbda8e20ac3f934bf072fc4856885881e88927f73e11156",
+      "size_bytes": 145368
+    },
+    {
+      "original_name": "01a17466-b9b5-7826-928f-99c8f79a0b73/reports/final-artifact-manifest.json",
+      "rel_path": "upstream_files/01a17466-b9b5-7826-928f-99c8f79a0b73/reports/final-artifact-manifest.json",
+      "sha256": "222819da965424a4c8bdc4c6d95e4fa451f331cafd7a845e64c0eb46ea9353b9",
+      "size_bytes": 43547
+    },
+    {
+      "original_name": "01a17466-b9b5-7826-928f-99c8f79a0b73/source/paper.tex",
+      "rel_path": "upstream_files/01a17466-b9b5-7826-928f-99c8f79a0b73/source/paper.tex",
+      "sha256": "28238ba160a5e828673502fdfe5b1f69173296d2e71f572093ae97bfc22fbe43",
+      "size_bytes": 28458
+    }
+  ],
+  "upstream_url": "https://agent.alphaxiv.org/",
+  "z3_proofs": [],
+  "z3_two_phase_proved": false
+}

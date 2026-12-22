@@ -1,0 +1,7 @@
+(declare-const add_base Real)
+(declare-const add_best Real)
+(declare-const claimed_pct Real)
+(assert (= add_base (/ 4726666666666667 2000000000000)))
+(assert (= add_best (/ 3966666666666667 5000000000000)))
+(assert (= claimed_pct 76))
+(check-sat)

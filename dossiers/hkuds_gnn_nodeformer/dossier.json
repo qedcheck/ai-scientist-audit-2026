@@ -1,0 +1,63 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Table-vs-JSON Mismatch (48.90 pp) & Failed Runs",
+  "cohort": "HKUDS AI-Researcher",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "eac0d12b7432195671519bb4434796cc4e2254f78ea74008d2d56581b57dd76e",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "hkuds_gnn_nodeformer",
+  "study_id": "hkuds:gnn_nodeformer",
+  "summary": "Table 3 (p.5 L57,62) reports Cora ablation 80.60% / 80.90% and Table 4 reports 83.20%, whereas bundled project/ablation_results.json records best_val_acc=0.322, best_test_acc=0.317 (48.90 pp gap) and project/enhanced_results.json records 'All runs failed' across Cora, CiteSeer, and PubMed (Table 2 matches comparative_results.json; Dual Z3 + Lean 4.37.1 verified).",
+  "team": "hkuds",
+  "title": "HKUDS AI-Researcher (gnn_nodeformer): Table 3 80.60% vs. Bundled ablation_results.json 31.70%",
+  "upstream_files": [
+    {
+      "original_name": "paper.pdf",
+      "rel_path": "upstream_files/paper.pdf",
+      "sha256": "3d5a46eb30e926bf76186f46ffb5fc5be6f04d9ba3e2a0b186bfc3fb1bfe32ca",
+      "size_bytes": 167131
+    },
+    {
+      "original_name": "paper.pdf_pages.txt",
+      "rel_path": "upstream_files/paper.pdf_pages.txt",
+      "sha256": "738cd3f17cac5f8cfff5319e3f9875b3e7eacb9e4382b06417aa606b8cc0ea0d",
+      "size_bytes": 22243
+    },
+    {
+      "original_name": "project/ablation_results.json",
+      "rel_path": "upstream_files/project/ablation_results.json",
+      "sha256": "ce95859f115269340fb945579fb8ffb4abd41bda76f94043174c9623fc67a8f3",
+      "size_bytes": 2207
+    },
+    {
+      "original_name": "project/enhanced_results.json",
+      "rel_path": "upstream_files/project/enhanced_results.json",
+      "sha256": "dfa99293b7a28109afb9977a8aad673ab9aab34ae7c4157d8842ed721f59f84f",
+      "size_bytes": 536
+    },
+    {
+      "original_name": "project/experiment_summary.txt",
+      "rel_path": "upstream_files/project/experiment_summary.txt",
+      "sha256": "c0eb60de9100fdd8dc4ca03d5d1b0aa70ac275e1d863286e4e0f837709e8f676",
+      "size_bytes": 467
+    }
+  ],
+  "upstream_url": "https://github.com/HKUDS/AI-Researcher",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "bf094f5ac9841e3759bbdc4b6481b924e2292d30caa1e15cc1bbf365390d2177",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "3856ab12bd47967d13234aadc30363c849939efd59be28ddd7613acdadee5ffb",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

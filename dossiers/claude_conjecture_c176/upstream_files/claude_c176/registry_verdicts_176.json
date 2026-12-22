@@ -1,0 +1,511 @@
+{
+  "conjecture_id": "176",
+  "contaminated_assembly_count": 1,
+  "ncbi_external_alerts": [
+    {
+      "accession": "GCA_000306725.1",
+      "assembly_level": "Complete Genome",
+      "assembly_status": "current",
+      "atypical_warnings": [
+        "contaminated"
+      ],
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_NCBI_ASSEMBLY_QUALITY_ALERT",
+      "flags": [
+        "atypical_contaminated"
+      ],
+      "identifier": "GCA_000306725.1",
+      "kind": "ncbi_assembly",
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "required_followup": "Contig-level locus localization and leave-one-out sensitivity are required rather than claiming automatic one-shot falsification.",
+      "status": "EXTERNAL_DB_HYGIENE_ALERT_NOT_FOUND_IN_SCOPE",
+      "suppression_reason": ""
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A1C6J8M8",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "2f98cb930374ec63cc460827a4a5bfadef2d6c540e2d628ce8bff2bd25b6dabd",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A351YVJ8",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "94b564049a99123d4ed94421b2d8bf23debe9c14e292a9261b2bb2a63e2f6ac9",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A356IYB5",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "37f00ae4dbf7eb8cba473888daf147a000639c433936211a442b108a2ff450f8",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A849QMJ7",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "0829e2a3054af7c13808aa88afe91f80b2975f29b82d2c04b6ccc4efa8339460",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    }
+  ],
+  "records": {
+    "doi": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1002/1873-3468.70457",
+        "kind": "doi",
+        "metadata": {
+          "title": "The\n                    <i>Shewanella oneidensis</i>\n                    Fic enzyme\n                    <scp>SoFic</scp>\n                    targets the switch‐I region of\n                    <scp>EF</scp>\n                    ‐Tu for\n                    <scp>AMPylation</scp>",
+          "type": "journal-article",
+          "year": 2026
+        },
+        "raw_sha256": "c8957c75c8e337d1403503ae69b9437d7a0a3dbb8c6d9831a2ff6b010d104ae6",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.molcel.2014.05.017",
+        "kind": "doi",
+        "metadata": {
+          "title": "Direct Evaluation of tRNA Aminoacylation Status by the T-Box Riboswitch Using tRNA-mRNA Stacking and Steric Readout",
+          "type": "journal-article",
+          "year": 2014
+        },
+        "raw_sha256": "75aa4af08929d0e435bdf823b4b39a0168856bc200318de2a9b8611968e8c712",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-022-30328-1",
+        "kind": "doi",
+        "metadata": {
+          "title": "A nucleotide-sensing oligomerization mechanism that controls NrdR-dependent transcription of ribonucleotide reductases",
+          "type": "journal-article",
+          "year": 2022
+        },
+        "raw_sha256": "4ebd24ccd20d88d4577a0fca5b0e1c0fd06699f5b48b4c1a2a41d9fee8f692f2",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-022-35522-9",
+        "kind": "doi",
+        "metadata": {
+          "title": "A secreted effector with a dual role as a toxin and as a transcriptional factor",
+          "type": "journal-article",
+          "year": 2022
+        },
+        "raw_sha256": "62800226c08d430fa25b07c481e29cc0256149610a8bccf7406d89c604651a42",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.1516930113",
+        "kind": "doi",
+        "metadata": {
+          "title": "Intrinsic regulation of FIC-domain AMP-transferases by oligomerization and automodification",
+          "type": "journal-article",
+          "year": 2016
+        },
+        "raw_sha256": "3f479165a817767838d23777e7be28f61aaaa5d61762a340d5ec60f93d5ea69c",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.2102212119",
+        "kind": "doi",
+        "metadata": {
+          "title": "A hyperpromiscuous antitoxin protein domain for the neutralization of diverse toxin domains",
+          "type": "journal-article",
+          "year": 2022
+        },
+        "raw_sha256": "47b94895cdda7d0c88c56c5163fa9369ab098c82160602335528f25b3014b802",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/nar/gki709",
+        "kind": "doi",
+        "metadata": {
+          "title": "Discovery of the principal specific transcription factors of Apicomplexa and their implication for the evolution of the AP2-integrase DNA binding domains",
+          "type": "journal-article",
+          "year": 2005
+        },
+        "raw_sha256": "7834866777d1da9efdb7b4b5c18863c6bef00b2250cf447d27218be030ff4553",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/nargab/lqad076",
+        "kind": "doi",
+        "metadata": {
+          "title": "Nuclease genes occupy boundaries of genetic exchange between bacteriophages",
+          "type": "journal-article",
+          "year": 2023
+        },
+        "raw_sha256": "ef895265a7a2c1b8c58808bc7201e96bf8783b0af3624c88a95c0fd1e3da5bc8",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1111/mmi.15349",
+        "kind": "doi",
+        "metadata": {
+          "title": "<scp>NrdR</scp>\n                    in\n                    <i>Streptococcus</i>\n                    and\n                    <i>Listeria</i>\n                    spp.:\n                    <scp>DNA</scp>\n                    Helix Phase Dependence of the Bacterial Ribonucleotide Reductase Repressor",
+          "type": "journal-article",
+          "year": 2025
+        },
+        "raw_sha256": "9531cb9147b733a959e61e6d4a17b3a0029d94561c898964bec3b98878cf1630",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1371/journal.pbio.3000274",
+        "kind": "doi",
+        "metadata": {
+          "title": "mRNA association by aminoacyl tRNA synthetase occurs at a putative anticodon mimic and autoregulates translation in response to tRNA levels",
+          "type": "journal-article",
+          "year": 2019
+        },
+        "raw_sha256": "ed607d3f32ae4790147e76e5ce573c6e6b462265b7b4f3484398584c9386278a",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1371/journal.pgen.1001149",
+        "kind": "doi",
+        "metadata": {
+          "title": "Tight Regulation of the intS Gene of the KplE1 Prophage: A New Paradigm for Integrase Gene Regulation",
+          "type": "journal-article",
+          "year": 2010
+        },
+        "raw_sha256": "a59694bbc19d6a45cf9ac7249f6f9c0ef56541e7cf05f28ae618188ac0698d69",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.15252/embj.2019102177",
+        "kind": "doi",
+        "metadata": {
+          "title": "An oligomeric state‐dependent switch in the ER enzyme FICD regulates AMPylation and deAMPylation of BiP",
+          "type": "journal-article",
+          "year": 2019
+        },
+        "raw_sha256": "1a914898729757b68b9a3cb9478a35009916442305c30cd0cddc2bf6f6909a39",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.15252/msb.20209880",
+        "kind": "doi",
+        "metadata": {
+          "title": "Sequence analysis of tyrosine recombinases allows annotation of mobile genetic elements in prokaryotic genomes",
+          "type": "journal-article",
+          "year": 2021
+        },
+        "raw_sha256": "b1c07bff490e5c541ae1d78999756a2ab0f03e7abd929c542c4a94744d5d6455",
+        "registration_agency": "Crossref"
+      }
+    ],
+    "ncbi_assembly": [
+      {
+        "cache_status": "CONFOUNDED_ATYPICAL_OR_METADATA_DRIFT",
+        "detail": "assembly_atypical",
+        "identifier": "GCA_000306725.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Complete Genome",
+          "assembly_status": "current",
+          "warnings": [
+            "contaminated"
+          ]
+        },
+        "raw_sha256": "c2a3d380a958ac902062ca12aa52a8d8ac537794f80c133ca965c84a7e68548f",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_963806385.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "aeb048124dff99658df425f75c9ce883213d27682c37cacd47c9c56a50f58628",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_964366925.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "d8651a9197684802e79a774704ab391b63f20f675ce507a49675aa301ef13189",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_964383425.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "d8651a9197684802e79a774704ab391b63f20f675ce507a49675aa301ef13189",
+        "registration_agency": "NCBI"
+      }
+    ],
+    "pdb": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "pdb_entry_200",
+        "identifier": "3JU0",
+        "kind": "pdb",
+        "metadata": {},
+        "raw_sha256": "19ab3bdf640bf637e319af9668ce73dab1f0112f6d3ed90a417e3b1383b6ea03",
+        "registration_agency": "RCSB_PDB"
+      }
+    ],
+    "uniprot": [
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A1C6J8M8",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "2f98cb930374ec63cc460827a4a5bfadef2d6c540e2d628ce8bff2bd25b6dabd",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A351YVJ8",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "94b564049a99123d4ed94421b2d8bf23debe9c14e292a9261b2bb2a63e2f6ac9",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A356IYB5",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "37f00ae4dbf7eb8cba473888daf147a000639c433936211a442b108a2ff450f8",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A849QMJ7",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "0829e2a3054af7c13808aa88afe91f80b2975f29b82d2c04b6ccc4efa8339460",
+        "registration_agency": "UniProt"
+      }
+    ]
+  },
+  "schema": "tri_kernel.conjecture_registry_verdicts.v1",
+  "source_sqlite": "registry_cache_v4.sqlite3",
+  "stage1_status": "conjecture",
+  "stage1_verdict": "REFUTED_DEAD_END",
+  "summary": {
+    "doi": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 13,
+      "verified": 13
+    },
+    "ncbi_assembly": {
+      "confounded_atypical": 1,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 4,
+      "verified": 3
+    },
+    "pdb": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 1,
+      "verified": 1
+    },
+    "uniprot": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 4,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 4,
+      "total": 4,
+      "verified": 0
+    }
+  },
+  "title": "Some archaeal Fic proteins may bind their own promoters through a small β-sheet domain",
+  "undisclosed_db_alerts": [
+    {
+      "accession": "GCA_000306725.1",
+      "assembly_level": "Complete Genome",
+      "assembly_status": "current",
+      "atypical_warnings": [
+        "contaminated"
+      ],
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_NCBI_ASSEMBLY_QUALITY_ALERT",
+      "flags": [
+        "atypical_contaminated"
+      ],
+      "identifier": "GCA_000306725.1",
+      "kind": "ncbi_assembly",
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "required_followup": "Contig-level locus localization and leave-one-out sensitivity are required rather than claiming automatic one-shot falsification.",
+      "status": "EXTERNAL_DB_HYGIENE_ALERT_NOT_FOUND_IN_SCOPE",
+      "suppression_reason": ""
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A1C6J8M8",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "2f98cb930374ec63cc460827a4a5bfadef2d6c540e2d628ce8bff2bd25b6dabd",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A351YVJ8",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "94b564049a99123d4ed94421b2d8bf23debe9c14e292a9261b2bb2a63e2f6ac9",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A356IYB5",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "37f00ae4dbf7eb8cba473888daf147a000639c433936211a442b108a2ff450f8",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A849QMJ7",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "0829e2a3054af7c13808aa88afe91f80b2975f29b82d2c04b6ccc4efa8339460",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    }
+  ],
+  "unverified_network_alerts": []
+}

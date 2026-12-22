@@ -1,0 +1,8 @@
+(declare-const claimed_ci_hw Real)
+(declare-const seed_max Real)
+(declare-const seed_min Real)
+(assert (= seed_min 2280))
+(assert (= seed_max 7010))
+(assert (= claimed_ci_hw 298))
+(assert (not (not (<= (* (/ 23 50) (- seed_max seed_min)) claimed_ci_hw))))
+(check-sat)

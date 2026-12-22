@@ -1,0 +1,96 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Prose vs. Adjacent Table Contradiction & SEM/N",
+  "cohort": "Sakana",
+  "finding_codes": [
+    "SEM_DIVIDED_BY_N_NOT_SQRT_N",
+    "PROSE_VS_TABLE_CONTRADICTION"
+  ],
+  "lean4_kernel_proved": false,
+  "lean4_proof": null,
+  "lean4_proof_sha256": null,
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "sakana_v1_mdl_grokking_correlation",
+  "study_id": "sakana_v1:mdl_grokking_correlation",
+  "summary": "p.6 L47 states the model failed to reach 95% accuracy while adjacent Table 2 (p.6 L44) reports 7347/7390 steps to 95%/99% accuracy, and experiment.py#L422 divides std by N.",
+  "team": "sakana",
+  "title": "Sakana AI-Scientist (mdl_grokking_correlation): Prose 'Never Reached 95%' vs. Adjacent Table 2",
+  "upstream_files": [
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_5.py",
+      "rel_path": "upstream_files/run_5.py",
+      "sha256": "a5284cbe7f09af043725e11733f43ae7d223c3c42d5c916256bb38a84f9ef9b0",
+      "size_bytes": 13812
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_4/final_info_permutation_1.json",
+      "rel_path": "upstream_files/run_4/final_info_permutation_1.json",
+      "sha256": "a6015d3e3d81e6eedfdecbf8a564ca67020a3f86fc9fe0431472a5977a91a817",
+      "size_bytes": 179
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_4/final_info_permutation_2.json",
+      "rel_path": "upstream_files/run_4/final_info_permutation_2.json",
+      "sha256": "9102147cd3ec49421ab25953eb61d8bce964ee1bb972e4ec9cb827963f55af51",
+      "size_bytes": 198
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_5.py",
+      "rel_path": "upstream_files/dup_4_run_5.py",
+      "sha256": "a5284cbe7f09af043725e11733f43ae7d223c3c42d5c916256bb38a84f9ef9b0",
+      "size_bytes": 13812
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/mdl_grokking_correlation.pdf",
+      "rel_path": "upstream_files/mdl_grokking_correlation.pdf",
+      "sha256": "da81c740914cf3e8b566c73ace0fe96d3380de5a5ad0d05a23aed01c963ac6af",
+      "size_bytes": 668441
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/mdl_grokking_correlation.pdf_pages.txt",
+      "rel_path": "upstream_files/mdl_grokking_correlation.pdf_pages.txt",
+      "sha256": "74a60f7d5cd3bb693d885591e56db704a35444e0991d0039a587cd380145405b",
+      "size_bytes": 28149
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_5.py",
+      "rel_path": "upstream_files/dup_7_run_5.py",
+      "sha256": "a5284cbe7f09af043725e11733f43ae7d223c3c42d5c916256bb38a84f9ef9b0",
+      "size_bytes": 13812
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_5.py",
+      "rel_path": "upstream_files/dup_8_run_5.py",
+      "sha256": "a5284cbe7f09af043725e11733f43ae7d223c3c42d5c916256bb38a84f9ef9b0",
+      "size_bytes": 13812
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_5.py",
+      "rel_path": "upstream_files/dup_9_run_5.py",
+      "sha256": "a5284cbe7f09af043725e11733f43ae7d223c3c42d5c916256bb38a84f9ef9b0",
+      "size_bytes": 13812
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_5.py",
+      "rel_path": "upstream_files/dup_10_run_5.py",
+      "sha256": "a5284cbe7f09af043725e11733f43ae7d223c3c42d5c916256bb38a84f9ef9b0",
+      "size_bytes": 13812
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_4/final_info.json",
+      "rel_path": "upstream_files/run_4/final_info.json",
+      "sha256": "3a4222960af8cdd20886da6040655e12e77191f95a682a4e82c25d27019211c5",
+      "size_bytes": 3554
+    },
+    {
+      "original_name": "sakana_v1_mdl_grokking_correlation/example_papers/mdl_grokking_correlation/run_4/final_info_permutation_0.json",
+      "rel_path": "upstream_files/run_4/final_info_permutation_0.json",
+      "sha256": "c3bfa1ca2bd4e40811d8a1093b9fe30373a88c40eacb5be9ab793a774446efd0",
+      "size_bytes": 186
+    }
+  ],
+  "upstream_url": "https://github.com/SakanaAI/AI-Scientist",
+  "z3_proofs": [],
+  "z3_two_phase_proved": false
+}

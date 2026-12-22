@@ -1,0 +1,57 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Permutation-Invariance Theorem Refutation (Lean 4)",
+  "cohort": "ResearAI DeepScientist",
+  "finding_codes": [
+    "ALGORITHMIC_INVARIANCE_REFUTED"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "1e5dc1704c346f6ec1e823e302c26a9ba69c0c99d4c21fb6eff2c34c2aa8f55a",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "researai_ds_tdt",
+  "study_id": "researai:ds_tdt",
+  "summary": "DS_TDT.pdf (p.2-3) claims CWT preserves positional token order to locate anomalies in text. However, scripts/detectors/tdt.py#L35-39 passes the 1D discrepancy values to scipy.stats.gaussian_kde before pywt.cwt. Lean 4.37.1 theorem kde_swap_invariant proves 1D KDE is strictly invariant under token permutations, destroying 100% of positional information prior to wavelet analysis.",
+  "team": "researai",
+  "title": "ResearAI DeepScientist (TDT): Permutation-Invariant Gaussian KDE Erases 100% of Token Order Before CWT",
+  "upstream_files": [
+    {
+      "original_name": "DS_TDT.pdf",
+      "rel_path": "upstream_files/DS_TDT.pdf",
+      "sha256": "ca809a101b8b09973f0f6c638a45c6e386536d781f36d38665b5c4abd9cfb7cf",
+      "size_bytes": 497030
+    },
+    {
+      "original_name": "DS_TDT.pdf_pages.txt",
+      "rel_path": "upstream_files/DS_TDT.pdf_pages.txt",
+      "sha256": "850eb406854855e75902dfbe1073a96a44be10c2804bc81415dcc39846eba220",
+      "size_bytes": 36607
+    },
+    {
+      "original_name": "scripts/detectors/configs/tdt.json",
+      "rel_path": "upstream_files/scripts/detectors/configs/tdt.json",
+      "sha256": "0a437574018b06a7812bdb2f56e84934cf515c8369cead80aff9b6594e104c1f",
+      "size_bytes": 322
+    },
+    {
+      "original_name": "scripts/detectors/tdt.py",
+      "rel_path": "upstream_files/scripts/detectors/tdt.py",
+      "sha256": "3c3bba924cc8cfc9cdf9829ce4aec343749d28eb20f0dbc9f27c72a5e7eaee39",
+      "size_bytes": 11734
+    }
+  ],
+  "upstream_url": "https://github.com/ResearAI/TDT-Text-Detect",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "e008ac3527ca334b447edd730087e226a37a5e6bbc5cdc5a868906d10a9d0407",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "a128dbb0c3f2feccbe0967bf60893e7e84dd62e5f67029262f30f8578255bdfb",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

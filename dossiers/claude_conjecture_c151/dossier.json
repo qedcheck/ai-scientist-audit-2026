@@ -1,0 +1,60 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Silent Primary-Registry Staleness (Structural Anchor Extinction)",
+  "cohort": "ClaudeConjectures",
+  "finding_codes": [
+    "PRIMARY_REGISTRY_ANCHOR_INACTIVE"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "97f17a5d2059d0c6d310905683325dca54cd672d711de0079379569d82de136c",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "claude_conjecture_c151",
+  "study_id": "claude_conjecture:c151",
+  "summary": "All 6 cited UniProtKB/AlphaFold structural model anchors (including main superposition anchor A0A0G1D4G7) currently return entryType: Inactive from live UniProtKB without page-level staleness notice (queried 2026-12-21; Two-Phase Z3 UNSAT on active-anchor premise). Note: UniProt TrEMBL deactivation reflects database redundancy/curation lifecycle rather than direct refutation of the underlying biological hypothesis.",
+  "team": "anthropic",
+  "title": "Claude Conjectures c151: 6/6 Cited UniProtKB/AlphaFold Models Are Inactive",
+  "upstream_files": [
+    {
+      "original_name": "claude_c151/page_151.json",
+      "rel_path": "upstream_files/claude_c151/page_151.json",
+      "sha256": "af8711103b932a5c1e9096c6fdb192ea43b66a732529c687516142ef780816b3",
+      "size_bytes": 31421
+    },
+    {
+      "original_name": "claude_c151/registry_verdicts_151.json",
+      "rel_path": "upstream_files/claude_c151/registry_verdicts_151.json",
+      "sha256": "b81f08deada0b52c9926af3bff0a0853fe503ab016fb657fe1620169f9cbf506",
+      "size_bytes": 21358
+    }
+  ],
+  "upstream_url": "https://conjectures.claude.com/conjectures/c151",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= cited_models 6)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= active_models 0)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= inactive_models 6)",
+          "id": "premise_2"
+        }
+      ],
+      "goal": "(not (= active_models cited_models))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "d03a23e0e984521458efca407085ba7a4c021fe6b03cc55fd55de720e4027c8c",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "68096ff88ab22c68e983a620b63ab4ba0cd44714da119662ca3983cb5a9fb5df",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

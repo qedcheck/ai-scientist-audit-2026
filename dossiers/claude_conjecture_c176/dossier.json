@@ -1,0 +1,65 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Silent Primary-Registry Staleness & Contaminated Assembly Warning",
+  "cohort": "ClaudeConjectures",
+  "finding_codes": [
+    "PRIMARY_REGISTRY_ANCHOR_INACTIVE",
+    "NCBI_ASSEMBLY_CONTAMINATED_WARNING"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "57b394f08ba54a1327f56b2b2ed05cc02bc885b1b84d9d54301b3b69ab54c164",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "claude_conjecture_c176",
+  "study_id": "claude_conjecture:c176",
+  "summary": "All 4 cited UniProtKB structural models return entryType: Inactive and focal archaeal assembly GCA_000306725.1 carries an undisclosed NCBI Datasets v2 'contaminated' warning (queried 2026-12-21; Two-Phase Z3 UNSAT on active/unflagged premise).",
+  "team": "anthropic",
+  "title": "Claude Conjectures c176: 4/4 UniProt Models Inactive + NCBI Contaminated Warning on GCA_000306725.1",
+  "upstream_files": [
+    {
+      "original_name": "claude_c176/page_176.json",
+      "rel_path": "upstream_files/claude_c176/page_176.json",
+      "sha256": "67edb9c703dbab08989a7b1860f56cc7e2ef42000e5db7a100722d8628abf551",
+      "size_bytes": 31106
+    },
+    {
+      "original_name": "claude_c176/registry_verdicts_176.json",
+      "rel_path": "upstream_files/claude_c176/registry_verdicts_176.json",
+      "sha256": "9b838a1343dbe1edf3285da265718ed59b620f3698d7b3517e68900c74615d2f",
+      "size_bytes": 18617
+    }
+  ],
+  "upstream_url": "https://conjectures.claude.com/conjectures/c176",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= cited_models 4)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= active_models 0)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= inactive_models 4)",
+          "id": "premise_2"
+        },
+        {
+          "expr": "(= contaminated_assemblies 1)",
+          "id": "premise_3"
+        }
+      ],
+      "goal": "(not (and (= active_models cited_models) (= contaminated_assemblies 0)))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "eab1aaf48775b07e3eb656b0e3f0e74d94310bf14d977e71fd65a6cdfea3bc65",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "34a77cf8ebbf0d80e0b09e6fceea5e977de95b168dabeb2a7c0a88f946ece7a6",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

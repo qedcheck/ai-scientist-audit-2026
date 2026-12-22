@@ -1,0 +1,58 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Epoch-0 Crash Reported as Completed Dataset",
+  "cohort": "HKUDS AI-Researcher",
+  "finding_codes": [
+    "CRASHED_RUN_REPORTED_AS_COMPLETE",
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "2c74ab07e349a66121c28fe53d050efcd1b41db4c694dac5b8e3a6003f4c17e3",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "hkuds_hgcl",
+  "study_id": "hkuds:hgcl",
+  "summary": "Table 7 (p.8 L74-75) reports completed Gowalla metrics 0.0602 / 0.0483 and states dataset integration challenges were resolved, whereas both bundled final experiment logs crash on Gowalla at epoch 0 (FileNotFoundError trnMat.pkl and AttributeError Tensor has no attribute tocoo; Table 7 Yelp 0.0577/0.0469 matches logs; Dual Z3 + Lean 4.37.1 verified).",
+  "team": "hkuds",
+  "title": "HKUDS AI-Researcher (hgcl): Table 7 Gowalla 0.0602/0.0483 vs. Both Final Logs Crashing at Epoch 0",
+  "upstream_files": [
+    {
+      "original_name": "paper.pdf",
+      "rel_path": "upstream_files/paper.pdf",
+      "sha256": "93298acf5f1b927f467f1359b0db72ed248a459c6d370b400aeaaf8ac6c99942",
+      "size_bytes": 600882
+    },
+    {
+      "original_name": "paper.pdf_pages.txt",
+      "rel_path": "upstream_files/paper.pdf_pages.txt",
+      "sha256": "fe43cb111fc8857a5230afc4a6fd586d0ddb9b48c4a8b953c90a9d9f467f57ae",
+      "size_bytes": 30340
+    },
+    {
+      "original_name": "project/logs/final_experiments/experiment_20250123_094009.log",
+      "rel_path": "upstream_files/project/logs/final_experiments/experiment_20250123_094009.log",
+      "sha256": "c91e2a3663b8aab457befaafa40bc8af7268722174825818fd94b7029571b991",
+      "size_bytes": 4256
+    },
+    {
+      "original_name": "project/logs/final_experiments/experiment_20250123_100251.log",
+      "rel_path": "upstream_files/project/logs/final_experiments/experiment_20250123_100251.log",
+      "sha256": "de9ac490ed64e2b949532bfd864735d5fc3a3375757c62f310c52ec4ed41e1e2",
+      "size_bytes": 4314
+    }
+  ],
+  "upstream_url": "https://github.com/HKUDS/AI-Researcher",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "43b1100c3de1a28b80b0536da56a7f0c5cebc96c046d73f7acd43c2d93999970",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "94483931917bcb2741b25da6cec19dfbad53eec8fecdeff78df36a47e9f2e093",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

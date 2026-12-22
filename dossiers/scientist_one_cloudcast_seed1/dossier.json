@@ -1,0 +1,51 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Abstract-vs-Main-Table Contradiction",
+  "cohort": "ScientistOne",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "1f4d86b6b632b0abf4ecad52c50ad2e6f25934f986232ddb782c8f78ffa921e7",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "scientist_one_cloudcast_seed1",
+  "study_id": "scientist_one:cloudcast-seed1",
+  "summary": "Abstract (p.1 L17) claims SOTA total transfer cost 618.09 outperforming Engram (622.00) and Human SOTA (626.24), matching Section 4 (5 x 123.62 = 618.10) and Table 2 (618.09), whereas Table 1 (p.7 L21) prints Ours = 1089.146007 (471.06 $/GB worse than claimed; Dual Z3 + Lean 4.37.1 verified).",
+  "team": "google_cloud",
+  "title": "Google Cloud ScientistOne (cloudcast-seed1): Abstract 618.09 vs. Main Table 1 Ours = 1089.146007",
+  "upstream_files": [
+    {
+      "original_name": "generated-papers/adrs/cloudcast-seed1.pdf",
+      "rel_path": "upstream_files/generated-papers/adrs/cloudcast-seed1.pdf",
+      "sha256": "ea5827dfbf884717209cab463264f525f24edca8254daac9eecf1be3f93ca243",
+      "size_bytes": 2934412
+    },
+    {
+      "original_name": "generated-papers/adrs/cloudcast-seed1.pdf_pages.txt",
+      "rel_path": "upstream_files/generated-papers/adrs/cloudcast-seed1.pdf_pages.txt",
+      "sha256": "35fe18eecd5c38327cc17e5704a9cef784eb91d13d34e15bb432fa3443cc60cf",
+      "size_bytes": 38218
+    },
+    {
+      "original_name": "solution-code/adrs/cloudcast-seed1.py",
+      "rel_path": "upstream_files/solution-code/adrs/cloudcast-seed1.py",
+      "sha256": "53ce1c2dca5c45a45441a4276b73b6d0c9accdfc4b8bf6546b0695d3c0b74415",
+      "size_bytes": 14270
+    }
+  ],
+  "upstream_url": "https://arxiv.org/abs/2605.26340",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "1f0c34aac5f07de035773921075598b4fc1b148e5fe785843bc5e4b36a4981b1",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "6a48c5d0e41d16be272aa631b8d9c2264ca053168aaec1ed5bda7313b76184d4",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

@@ -1,0 +1,8 @@
+(declare-const uniprot_active Int)
+(declare-const uniprot_inactive Int)
+(declare-const uniprot_total Int)
+(assert (= uniprot_total 3))
+(assert (= uniprot_active 2))
+(assert (= uniprot_inactive 1))
+(assert (not (not (= uniprot_active uniprot_total))))
+(check-sat)

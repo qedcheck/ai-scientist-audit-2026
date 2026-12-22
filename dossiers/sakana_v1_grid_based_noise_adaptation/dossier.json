@@ -1,0 +1,87 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Table vs. All-Runs Bound Contradiction",
+  "cohort": "Sakana",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH",
+    "CAUSAL_ABLATION_DIRECTION_INVERTED"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "33264bb2d57dae44b0ed604fa9fd0ac5fa33ca4c36b96594a40a25a4d931c505",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "sakana_v1_grid_based_noise_adaptation",
+  "study_id": "sakana_v1:grid_based_noise_adaptation",
+  "summary": "Table 1 reports mean 4-dataset KL divergence 0.3934 (below 0.4409 baseline), whereas every run in run_0..5/final_info.json has 4-dataset mean >= 0.4178 (run_3 is 0.4863; Two-Phase Z3 UNSAT).",
+  "team": "sakana",
+  "title": "Sakana AI-Scientist (grid_based_noise_adaptation): Claimed Mean KL 0.3934 Below Every Run (>=0.4178)",
+  "upstream_files": [
+    {
+      "original_name": "sakana_v1_grid_based_noise_adaptation/example_papers/grid_based_noise_adaptation/experiment.py",
+      "rel_path": "upstream_files/experiment.py",
+      "sha256": "fc3f0ee629b8ca22e657503b1ff47eb18158c5269fa2a68105cbd4a1ec9f6597",
+      "size_bytes": 14036
+    },
+    {
+      "original_name": "sakana_v1_grid_based_noise_adaptation/example_papers/grid_based_noise_adaptation/grid_based_noise_adaptation.pdf",
+      "rel_path": "upstream_files/grid_based_noise_adaptation.pdf",
+      "sha256": "112dbf355ae5cc181923eed09f57ddb265971a0aaf21c2bde9bc1e5fc600544e",
+      "size_bytes": 1023132
+    },
+    {
+      "original_name": "sakana_v1_grid_based_noise_adaptation/example_papers/grid_based_noise_adaptation/grid_based_noise_adaptation.pdf_pages.txt",
+      "rel_path": "upstream_files/grid_based_noise_adaptation.pdf_pages.txt",
+      "sha256": "6e66bfe139f47bb331b07bf56ab2a61c75811c34b9538c3fb28440502d42a25e",
+      "size_bytes": 28498
+    },
+    {
+      "original_name": "sakana_v1_grid_based_noise_adaptation/example_papers/grid_based_noise_adaptation/run_0/final_info.json",
+      "rel_path": "upstream_files/run_0/final_info.json",
+      "sha256": "585c994e6954647df3d3311b9e86c5fda2723373973080bda7b3f3da3fd697f1",
+      "size_bytes": 669
+    },
+    {
+      "original_name": "sakana_v1_grid_based_noise_adaptation/example_papers/grid_based_noise_adaptation/run_3/final_info.json",
+      "rel_path": "upstream_files/run_3/final_info.json",
+      "sha256": "e53dade8996382b81854e315e0f6e7a82e37f68eab142a0dbf27416d9ae9731d",
+      "size_bytes": 1026
+    }
+  ],
+  "upstream_url": "https://github.com/SakanaAI/AI-Scientist",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= k0 (/ 3037373791494471 10000000000000000))",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= k1 (/ 1194079712419011 1000000000000000))",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= k2 (/ 15561079870429373 50000000000000000))",
+          "id": "premise_2"
+        },
+        {
+          "expr": "(= k3 (/ 2720298098577511 20000000000000000))",
+          "id": "premise_3"
+        },
+        {
+          "expr": "(= claimed_avg (/ 1967 5000))",
+          "id": "premise_4"
+        }
+      ],
+      "goal": "(not (<= (ite (>= (- (/ (+ (+ (+ k0 k1) k2) k3) (to_real 4)) claimed_avg) 0) (- (/ (+ (+ (+ k0 k1) k2) k3) (to_real 4)) claimed_avg) (- (- (/ (+ (+ (+ k0 k1) k2) k3) (to_real 4)) claimed_avg))) (/ 1 100)))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "e4fbb49f265399f80b83e61ebb6be847e123a5cb4d0b54c47ff00ab63f036173",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "6328caf96bf2a9804d1281b32be7106be5d12c85ec3e9070714b595c362fb9f2",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

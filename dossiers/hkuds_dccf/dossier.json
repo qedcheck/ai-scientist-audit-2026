@@ -1,0 +1,64 @@
+{
+  "audited_date_utc": "2026-12-22",
+  "category": "Table-vs-Log Contradiction & Crashed Revisions",
+  "cohort": "HKUDS AI-Researcher",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH",
+    "CRASHED_RUN_REPORTED_AS_COMPLETE"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "560ccee1c362e5fe16d11bb3f746d8b71cff42ce4db210d99e1aa2395ccdf1b5",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-22. Findings report verifiable cross-artifact mismatches or algorithmic invariances; they require human review and do not assert author intent.",
+  "slug": "hkuds_dccf",
+  "study_id": "hkuds:dccf",
+  "summary": "Tables 3-5 report Proposed Model Recall@20 = 0.0774 and Hierarchical Intents Recall@40 = 0.1226. Bundled training logs peak at 0.0464 (Deeper GNN), 11/12 revision logs crashed, and the sole completed revision log records Recall@20=0.0000 and Recall@40=0.0000 across every epoch (0.0774 appears only as Reg Loss at L81; Dual Z3 + Lean 4.37.1 verified).",
+  "team": "hkuds",
+  "title": "HKUDS AI-Researcher (dccf): Reported Recall 0.0774-0.1226 vs. 11/12 Crashed & Sole Revision Log 0.0000",
+  "upstream_files": [
+    {
+      "original_name": "paper.pdf",
+      "rel_path": "upstream_files/paper.pdf",
+      "sha256": "b0e771910b12de73b04b838e108af0c2e7ce101bd44c5860cf65749e5cf2b659",
+      "size_bytes": 604238
+    },
+    {
+      "original_name": "paper.pdf_pages.txt",
+      "rel_path": "upstream_files/paper.pdf_pages.txt",
+      "sha256": "7b14e0c02d8196ea194a899cb86018184234328ab5439ae08a8d75b5a0aa8107",
+      "size_bytes": 28076
+    },
+    {
+      "original_name": "project/revision_logs_2025-01-27-06-20.log",
+      "rel_path": "upstream_files/project/revision_logs_2025-01-27-06-20.log",
+      "sha256": "7ef1959e044bbb3a57e0739e16abd221058619fb8c31412816e5ac2d8af49628",
+      "size_bytes": 2128
+    },
+    {
+      "original_name": "project/revision_logs_2025-01-27-06-37.log",
+      "rel_path": "upstream_files/project/revision_logs_2025-01-27-06-37.log",
+      "sha256": "d8dce24918273e6e207ddae4992dc4bf89d53329242f26920a77bf5b71ed0c80",
+      "size_bytes": 8137
+    },
+    {
+      "original_name": "project/training_logs_2025-01-26-05-55.log",
+      "rel_path": "upstream_files/project/training_logs_2025-01-26-05-55.log",
+      "sha256": "a33211128afe5834a46e146569a80423662ee954bf6e7aab3fc45e593a961255",
+      "size_bytes": 37432
+    }
+  ],
+  "upstream_url": "https://github.com/HKUDS/AI-Researcher",
+  "z3_proofs": [
+    {
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "e156523653a0d75c970f68e826a8434c26ce7b1b19eb91e94325d46c4f75c525",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "cbea79148d597d7c6f2f39e7f81b418946a9e9a86d6f8abd21be565e1eed48c6",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

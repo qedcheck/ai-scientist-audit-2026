@@ -1,0 +1,315 @@
+{
+  "conjecture_id": "292",
+  "records": {
+    "doi": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.bcp.2014.03.001",
+        "kind": "doi",
+        "metadata": {
+          "title": "The flavoprotein FOXRED2 reductively activates nitro-chloromethylbenzindolines and other hypoxia-targeting prodrugs",
+          "type": "journal-article",
+          "year": 2014
+        },
+        "raw_sha256": "e3b04fa5cd5acf43451043178fb69bf39cae6ba6ef4ab518a185caf17d42fa70",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.chembiol.2023.06.011",
+        "kind": "doi",
+        "metadata": {
+          "title": "Genome- and metabolome-guided discovery of marine BamA inhibitors revealed a dedicated darobactin halogenase",
+          "type": "journal-article",
+          "year": 2023
+        },
+        "raw_sha256": "886821a09e872e81dffa4184c7f4d7a1826d67eaab2773bd0c03a232b59383c0",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.redox.2024.103102",
+        "kind": "doi",
+        "metadata": {
+          "title": "Identification of tyrosine brominated extracellular matrix proteins in normal and fibrotic lung tissues",
+          "type": "journal-article",
+          "year": 2024
+        },
+        "raw_sha256": "dc5fbb206a61e4197741cc169227fce06d75b01c665df540a6432a18555934e4",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1021/jacs.5c18350",
+        "kind": "doi",
+        "metadata": {
+          "title": "An Alkaloid Biosynthetic Gene Bundle in Animals",
+          "type": "journal-article",
+          "year": 2026
+        },
+        "raw_sha256": "0f8cf73697507c2765922d041386072559cb56090e8db37ac9b13b02bcecb94a",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-019-13498-3",
+        "kind": "doi",
+        "metadata": {
+          "title": "Metabolomics analysis of human acute graft-versus-host disease reveals changes in host and microbiota-derived metabolites",
+          "type": "journal-article",
+          "year": 2019
+        },
+        "raw_sha256": "bc8e60c477720c6544684ca560c7c7fedbdba97f0d4f7e04044fd636bac09ec1",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-022-29143-5",
+        "kind": "doi",
+        "metadata": {
+          "title": "Genome-wide association studies of metabolites in Finnish men identify disease-relevant loci",
+          "type": "journal-article",
+          "year": 2022
+        },
+        "raw_sha256": "4188ebfab341590755011698dc979f815808999d7c6ee8405d57619761523b10",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41598-022-10282-0",
+        "kind": "doi",
+        "metadata": {
+          "title": "Loss of microbiota-derived protective metabolites after neutropenic fever",
+          "type": "journal-article",
+          "year": 2022
+        },
+        "raw_sha256": "b4193f4ef8ba06aed09b87c92f0a4661a43a2178557f8bb378cacbc5c5f98adf",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41598-026-68614-3",
+        "kind": "doi",
+        "metadata": {
+          "title": "A genome-wide association study based on plasma high-throughput untargeted metabolomic profiles expands the number of genetically influenced metabolites in pigs",
+          "type": "journal-article",
+          "year": 2026
+        },
+        "raw_sha256": "6700d519778e71bfb482a76db697bbbd3014f0ba3a3770bc10e513ff60fedb1d",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.0837789100",
+        "kind": "doi",
+        "metadata": {
+          "title": "Characterization of a family of endogenous neuropeptide ligands for the G protein-coupled receptors GPR7 and GPR8",
+          "type": "journal-article",
+          "year": 2003
+        },
+        "raw_sha256": "0ef7adbc28d96b061a5e964d1327650e054114160b4bb2f1f32a1205e1ae0901",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.0900742106",
+        "kind": "doi",
+        "metadata": {
+          "title": "A luminal flavoprotein in endoplasmic reticulum-associated degradation",
+          "type": "journal-article",
+          "year": 2009
+        },
+        "raw_sha256": "00fe000990e96142b43033facb3e3a55685840413d1d07bd5ae3c86eaa1cc89d",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1074/jbc.m205883200",
+        "kind": "doi",
+        "metadata": {
+          "title": "Identification of a Neuropeptide Modified with Bromine as an Endogenous Ligand for GPR7",
+          "type": "journal-article",
+          "year": 2002
+        },
+        "raw_sha256": "567eaf5878acfb1c55a6739c9e295b8a42fd6f513b5c23ce6d7c61f50b88cdb3",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1126/science.1234055",
+        "kind": "doi",
+        "metadata": {
+          "title": "Futile Protein Folding Cycles in the ER Are Terminated by the Unfolded Protein O-Mannosylation Pathway",
+          "type": "journal-article",
+          "year": 2013
+        },
+        "raw_sha256": "d86234b86c29bc4718f2327ebd5775d8bcdea21a23de232a61b0cd25d19292dc",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1371/journal.pone.0017037",
+        "kind": "doi",
+        "metadata": {
+          "title": "Identification of the PDI-Family Member ERp90 as an Interaction Partner of ERFAD",
+          "type": "journal-article",
+          "year": 2011
+        },
+        "raw_sha256": "2e188116a1c915e9c07bba90638cf6d95023c11683314e3a9bde7aabae9efd85",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1681/asn.2017101064",
+        "kind": "doi",
+        "metadata": {
+          "title": "Serum 6-Bromotryptophan Levels Identified as a Risk Factor for CKD Progression",
+          "type": "journal-article",
+          "year": 2018
+        },
+        "raw_sha256": "0d652ac8929faefa16ee89842ec6045e9dfb8110a5de62dbad4a97b064cd098a",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.3390/biom12121841",
+        "kind": "doi",
+        "metadata": {
+          "title": "Halogenation of Peptides and Proteins Using Engineered Tryptophan Halogenase Enzymes",
+          "type": "journal-article",
+          "year": 2022
+        },
+        "raw_sha256": "a72a38e5973aab914b27283a6704ad767c8b98671f6a78aec6cc8b0ee7312845",
+        "registration_agency": "Crossref"
+      }
+    ],
+    "refseq": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "refseq_verified",
+        "identifier": "NP_001095841.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "protein",
+          "status": ""
+        },
+        "raw_sha256": "e70ca27a5743015271c75a0f6e2aa22e1fc6ad89ce54d604f5b8d1947555c5f3",
+        "registration_agency": "RefSeq"
+      }
+    ],
+    "uniprot": [
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A166ZN72",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "74ef69f7eb8eea3ba2dbd70242b0a5ec9f28e09116dc4e9d9dbeebfe184fe63e",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB reviewed (Swiss-Prot)",
+        "identifier": "Q8IWF2",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB reviewed (Swiss-Prot)"
+        },
+        "raw_sha256": "92e02ad0e1aa2be250e276f7857f8b13ed659eba2e298a5eef7ddfec9d690471",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB reviewed (Swiss-Prot)",
+        "identifier": "Q9P2K2",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB reviewed (Swiss-Prot)"
+        },
+        "raw_sha256": "9ac63a088fec6f06b303eee19e31e35f2b6b5fc01b60100246e48abeb243221c",
+        "registration_agency": "UniProt"
+      }
+    ]
+  },
+  "schema": "tri_kernel.conjecture_registry_verdicts.v1",
+  "source_sqlite": "registry_cache_v4.sqlite3",
+  "stage1_status": "conjecture",
+  "stage1_verdict": "REFUTED_DEAD_END",
+  "summary": {
+    "doi": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 15,
+      "verified": 15
+    },
+    "refseq": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 1,
+      "verified": 1
+    },
+    "uniprot": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 1,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 1,
+      "total": 3,
+      "verified": 2
+    }
+  },
+  "title": "Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan",
+  "undisclosed_db_alerts": [
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A166ZN72",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "74ef69f7eb8eea3ba2dbd70242b0a5ec9f28e09116dc4e9d9dbeebfe184fe63e",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    }
+  ],
+  "unverified_network_alerts": []
+}

@@ -1,0 +1,153 @@
+{
+  "paper": "P19",
+  "metadata_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/release-metadata.json",
+  "project_id": "01a174cd-bf6b-7f99-bb0b-83eb6303b143",
+  "visibility": "private",
+  "status": "LOCAL_INSPECTED_CANDIDATE_PARENT_PUBLICATION_REQUIRED",
+  "artifacts": [
+    {
+      "path": "paper/paper.pdf",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/paper/paper.pdf",
+      "sha256": "af41b6de786626b6882770d16a5121be3b5a0eb4c4378842b2a7cb1ed7073176",
+      "size": 163353,
+      "content_type": "application/pdf",
+      "kind": "pdf"
+    },
+    {
+      "path": "paper/source.zip",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/paper/source.zip",
+      "sha256": "c813e22e08af35ed99db01f6e1e5883025c37ee9136b7e363768b1f9a29a86e7",
+      "size": 985552,
+      "content_type": "application/zip",
+      "kind": "source"
+    },
+    {
+      "path": "paper/source-and-evidence.zip",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/paper/source-and-evidence.zip",
+      "sha256": "b7d46a9c5d1624f963c6a99b38c05f8e711fceec89ec2a02abbf1ffe04b93faf",
+      "size": 2102135,
+      "content_type": "application/zip",
+      "kind": "report"
+    },
+    {
+      "path": "reports/claim-ledger.jsonl",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/reports/claim-ledger.jsonl",
+      "sha256": "28fe966a7acdfd7b5f42e3592d8839eb0871bface231479b77aed0dedb7c9509",
+      "size": 352609,
+      "content_type": "application/x-ndjson",
+      "kind": "report"
+    },
+    {
+      "path": "results/metrics.json",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/results/metrics.json",
+      "sha256": "75910eeb3b3a851203dbfe7a1510d3dcc953280096241be3a6479f2a5e521ab6",
+      "size": 83847,
+      "content_type": "application/json",
+      "kind": "report"
+    },
+    {
+      "path": "logs/final-compile.log",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/logs/final-compile.log",
+      "sha256": "8eb4ce4e812bb58f3e2ff8745d35781d59c87e6bc93fbc40c3ea2c7cf0e61db9",
+      "size": 71768,
+      "content_type": "text/plain",
+      "kind": "report"
+    },
+    {
+      "path": "environment/paper-build.json",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/environment/paper-build.json",
+      "sha256": "aea7611c6e011d98ed1cd6c41aa9ebc1b1fbf7ec322a81d729fa471fdc8ca014",
+      "size": 2648,
+      "content_type": "application/json",
+      "kind": "report"
+    },
+    {
+      "path": "reports/agent-journey.json",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/reports/agent-journey.json",
+      "sha256": "c05d9e752ef0fddff8edc10b1a8a08b5c2ced9d9d934ef83668e364c349be13a",
+      "size": 8592,
+      "content_type": "application/json",
+      "kind": "report"
+    },
+    {
+      "path": "reports/final-qualification-review.json",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/reports/final-qualification-review.json",
+      "sha256": "9adaa81bdf05c40b355b14e6de550ac7bbf006ced2cee022884171b51ecaf113",
+      "size": 4167,
+      "content_type": "application/json",
+      "kind": "report"
+    },
+    {
+      "path": "reports/social-qualification-normalized.json",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/reports/social-qualification-normalized.json",
+      "sha256": "b3451554b6d46e66f4eda637c24882be8f75eca7a9004f638fc6e28e929f2bbc",
+      "size": 7797,
+      "content_type": "application/json",
+      "kind": "report"
+    },
+    {
+      "path": "reports/identity-provenance.json",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/reports/identity-provenance.json",
+      "sha256": "eb06232eaeae08531f0bd054549f86f9451d8f7de53d108822082631d8105108",
+      "size": 1230,
+      "content_type": "application/json",
+      "kind": "report"
+    },
+    {
+      "path": "release-metadata.json",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/release-metadata.json",
+      "sha256": "c5002bed6ce6eddeefc66e3cfe19bdfd43040efd08889941492c9ddb25320b15",
+      "size": 2473,
+      "content_type": "application/json",
+      "kind": "report"
+    },
+    {
+      "path": "CHANGE-SUMMARY.md",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/CHANGE-SUMMARY.md",
+      "sha256": "b5d0fc9c3d453999b87a15f6dd185f386d042578ed2e6b721bbec667e748ca70",
+      "size": 555,
+      "content_type": "text/markdown",
+      "kind": "report"
+    },
+    {
+      "path": "payload-manifest.json",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/payload-manifest.json",
+      "sha256": "96744fee145b5c8164ca8b6c613b849f7269c50e487c0b2ab39eb12b81d77e90",
+      "size": 23048,
+      "content_type": "application/json",
+      "kind": "report"
+    },
+    {
+      "path": "figures/evaluation_flow.pdf",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/figures/evaluation_flow.pdf",
+      "sha256": "c6fb5a50c332697edce9188960189b97f5ecc5a274d33674d7d1fc8a707d70a6",
+      "size": 6957,
+      "content_type": "application/pdf",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/evaluation_flow.svg",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/figures/evaluation_flow.svg",
+      "sha256": "843036d0af30db7b898de91f2f7f9a1d5977c137f3096cb5ed6159f2edd9a46d",
+      "size": 48704,
+      "content_type": "image/svg+xml",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/evaluation_flow.tex",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/figures/evaluation_flow.tex",
+      "sha256": "0418088360c99d081a059aba162b1735e171c32c879fd00256a0ade0873508b6",
+      "size": 3867,
+      "content_type": "application/x-tex",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/orx-tikz-preamble.tex",
+      "local_path": "/Users/<USER>/.local/share/openresearch/files/openresearch/qualification-release-20261110/group-1/P19/figures/orx-tikz-preamble.tex",
+      "sha256": "a1c24c26ae44dfa8754b38c4e63fe134734f3fd62859f0eeef15f7eb681b3a14",
+      "size": 2743,
+      "content_type": "application/x-tex",
+      "kind": "figure"
+    }
+  ]
+}

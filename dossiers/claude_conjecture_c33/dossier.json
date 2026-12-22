@@ -1,0 +1,60 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Registry Hygiene Notice (Wet-Lab Finding Intact)",
+  "cohort": "ClaudeConjectures (Wet-Lab Finding)",
+  "finding_codes": [
+    "NCBI_ASSEMBLY_SUPPRESSED"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "837edad107163803ce735a1bd8366d92c5d2dc94eae0185190648145d0018d0b",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "claude_conjecture_c33",
+  "study_id": "claude_conjecture:c33",
+  "summary": "2 of 17 cited coral assemblies (GCF_002571385.2, GCF_003704095.1) are suppressed in NCBI Datasets v2 without page disclosure (queried 2026-12-21). Cell-free Eco29kI DNA-cleavage wet-lab results and all 7/7 UniProt records remain valid and intact.",
+  "team": "anthropic",
+  "title": "Claude Conjectures Finding c33: 2/17 Coral Genome Assemblies Suppressed (Wet-Lab Assay Intact)",
+  "upstream_files": [
+    {
+      "original_name": "claude_c33/page_33.json",
+      "rel_path": "upstream_files/claude_c33/page_33.json",
+      "sha256": "e2737becd7de649cf0595c767a76a2f4d61cc4df345763d10aacabde85647b8e",
+      "size_bytes": 30143
+    },
+    {
+      "original_name": "claude_c33/registry_verdicts_33.json",
+      "rel_path": "upstream_files/claude_c33/registry_verdicts_33.json",
+      "sha256": "07b691148264597123c9a2666b15c27f7708823d4603e5a7a49d43c37e4ec12e",
+      "size_bytes": 21739
+    }
+  ],
+  "upstream_url": "https://conjectures.claude.com/conjectures/c33",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= asm_total 17)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= asm_current 15)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= asm_suppressed 2)",
+          "id": "premise_2"
+        }
+      ],
+      "goal": "(not (= asm_current asm_total))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "e054760ee46487e4985a56b947e0a7265e82ba47d3dfdddb85c2e2ec5f6d3453",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "b0d30bfbd4bf02f31f03a6d62534f4ecfb022963076cc21e15c69c3ba6d8c111",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

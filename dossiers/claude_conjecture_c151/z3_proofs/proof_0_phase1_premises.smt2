@@ -1,0 +1,7 @@
+(declare-const active_models Int)
+(declare-const cited_models Int)
+(declare-const inactive_models Int)
+(assert (= cited_models 6))
+(assert (= active_models 0))
+(assert (= inactive_models 6))
+(check-sat)

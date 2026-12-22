@@ -1,0 +1,60 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Silent Primary-Registry Staleness",
+  "cohort": "ClaudeConjectures",
+  "finding_codes": [
+    "PRIMARY_REGISTRY_ANCHOR_INACTIVE"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "0242c4781a5820cdccbaee26f16ace255b23a3dc3141fc942a1371e0e87b94dc",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "claude_conjecture_c292",
+  "study_id": "claude_conjecture:c292",
+  "summary": "One of two reference bacterial brominase anchors (DarH A0A166ZN72) returns entryType: Inactive in UniProtKB without notice; human ERFAD (Q8IWF2) and GWAS links remain valid (queried 2026-12-21).",
+  "team": "anthropic",
+  "title": "Claude Conjectures c292: Reference Bacterial Brominase DarH Anchor A0A166ZN72 Inactive",
+  "upstream_files": [
+    {
+      "original_name": "claude_c292/page_292.json",
+      "rel_path": "upstream_files/claude_c292/page_292.json",
+      "sha256": "b9c1832018f6500b457646a87958460b45a5851e1d0601d6487be2b8f5e17b5e",
+      "size_bytes": 27819
+    },
+    {
+      "original_name": "claude_c292/registry_verdicts_292.json",
+      "rel_path": "upstream_files/claude_c292/registry_verdicts_292.json",
+      "sha256": "3c092c93a064839863640e2ca7706f209a330b90166c7efed1826adbfbf726ce",
+      "size_bytes": 11265
+    }
+  ],
+  "upstream_url": "https://conjectures.claude.com/conjectures/c292",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= uniprot_total 3)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= uniprot_active 2)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= uniprot_inactive 1)",
+          "id": "premise_2"
+        }
+      ],
+      "goal": "(not (= uniprot_active uniprot_total))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "e444f77934a3d55b0236c7a6a242aa84063aeba149f99a83f6993564d82bf66d",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "6f62cf7eec4ebff2cabf9d871f03d9ac1b800d25f604a967171c4e0db29ee225",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

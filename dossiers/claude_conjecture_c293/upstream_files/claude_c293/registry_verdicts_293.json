@@ -1,0 +1,285 @@
+{
+  "conjecture_id": "293",
+  "records": {
+    "doi": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-019-08463-z",
+        "kind": "doi",
+        "metadata": {
+          "title": "Marine biofilms constitute a bank of hidden microbial diversity and functional potential",
+          "type": "journal-article",
+          "year": 2019
+        },
+        "raw_sha256": "a6d2ec9c5b56079031396351d1ba25683817c03c66168d6a4720badc871cff14",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-025-68142-0",
+        "kind": "doi",
+        "metadata": {
+          "title": "Cryo-EM structures of the tubulin cofactors reveal the molecular basis of alpha/beta-tubulin biogenesis",
+          "type": "journal-article",
+          "year": 2025
+        },
+        "raw_sha256": "518185268e92c9cb7da00b6508485ca5a6d43b808aa16452e77b037d91370747",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.012516899",
+        "kind": "doi",
+        "metadata": {
+          "title": "Genes for the cytoskeletal protein tubulin in the bacterial genus\n                    <i>Prosthecobacter</i>",
+          "type": "journal-article",
+          "year": 2002
+        },
+        "raw_sha256": "cbf67edfc7f1c6ca112458bd814ce45ddf717da119cd3b9e7dd8a13ea93a0500",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.030438197",
+        "kind": "doi",
+        "metadata": {
+          "title": "Defensive extrusive ectosymbionts of\n                    <i>Euplotidium</i>\n                    (Ciliophora) that contain microtubule-like structures are bacteria related to\n                    <i>Verrucomicrobia</i>",
+          "type": "journal-article",
+          "year": 2000
+        },
+        "raw_sha256": "96c6a7902ca15fda0d43538c68c888fe2e387d99f06dac202f6a3139829ce2e1",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.0502859102",
+        "kind": "doi",
+        "metadata": {
+          "title": "Structure of bacterial tubulin BtubA/B: Evidence for horizontal gene transfer",
+          "type": "journal-article",
+          "year": 2005
+        },
+        "raw_sha256": "3cd8fe250f9acfa25ad3ddef344344f0137a1314007b4d5b35cda6db93fdbed8",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.1705062114",
+        "kind": "doi",
+        "metadata": {
+          "title": "Four-stranded mini microtubules formed by\n                    <i>Prosthecobacter</i>\n                    BtubAB show dynamic instability",
+          "type": "journal-article",
+          "year": 2017
+        },
+        "raw_sha256": "174de38ce5b555764665e3b4b6e8b517a74f65683bf09c9db7c15711bc571e0a",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1074/jbc.273.1.167",
+        "kind": "doi",
+        "metadata": {
+          "title": "Control of the Structural Stability of the Tubulin Dimer by One High Affinity Bound Magnesium Ion at Nucleotide N-site",
+          "type": "journal-article",
+          "year": 1998
+        },
+        "raw_sha256": "a1451a8e809505ffe274a439b40e1c8baabe8abf4ab50e6eae994f1bf4147d61",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1126/sciadv.aeh1082",
+        "kind": "doi",
+        "metadata": {
+          "title": "Eukaryotic-like microtubules and dynamic instability of Asgard archaeal tubulins",
+          "type": "journal-article",
+          "year": 2026
+        },
+        "raw_sha256": "5e155c755c0e1fca13bc8bca7f610f5e3e691116aaf798aaed3d7a60e19b15dd",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/1745-6150-7-10",
+        "kind": "doi",
+        "metadata": {
+          "title": "Archaeal origin of tubulin",
+          "type": "journal-article",
+          "year": 2012
+        },
+        "raw_sha256": "582a4a2917d7c58b0840d80370d3795c64e52a80b7e467be3e79664480f28a6e",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.7554/elife.08811",
+        "kind": "doi",
+        "metadata": {
+          "title": "Tubulin cofactors and Arl2 are cage-like chaperones that regulate the soluble αβ-tubulin pool for microtubule dynamics",
+          "type": "journal-article",
+          "year": 2015
+        },
+        "raw_sha256": "548dbd89acfb2916548945f3eff62c6ab78e7d96a19ecbbf5df32e32c67a81c7",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.7554/elife.10113",
+        "kind": "doi",
+        "metadata": {
+          "title": "A mutation uncouples the tubulin conformational and GTPase cycles, revealing allosteric control of microtubule dynamics",
+          "type": "journal-article",
+          "year": 2015
+        },
+        "raw_sha256": "7fc8581774c72f100d8bf0c7a782aa9ad5ef41807e729f5ad803461588a112df",
+        "registration_agency": "Crossref"
+      }
+    ],
+    "pdb": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "pdb_entry_200",
+        "identifier": "1JFF",
+        "kind": "pdb",
+        "metadata": {},
+        "raw_sha256": "ab97797aceaa78814cb9e1d21b3362edbfeeb7d903f850a540f50cbcff2d1efd",
+        "registration_agency": "RCSB_PDB"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "pdb_entry_200",
+        "identifier": "5CA1",
+        "kind": "pdb",
+        "metadata": {},
+        "raw_sha256": "d38a6db2092a276894dd2ddc720d22943636b2086541830bdee617720e276d29",
+        "registration_agency": "RCSB_PDB"
+      }
+    ],
+    "refseq": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "refseq_verified",
+        "identifier": "XP_057313582.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "protein",
+          "status": ""
+        },
+        "raw_sha256": "e70ca27a5743015271c75a0f6e2aa22e1fc6ad89ce54d604f5b8d1947555c5f3",
+        "registration_agency": "RefSeq"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "refseq_suppressed",
+        "identifier": "XP_065059052.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "protein",
+          "status": "suppressed"
+        },
+        "raw_sha256": "e70ca27a5743015271c75a0f6e2aa22e1fc6ad89ce54d604f5b8d1947555c5f3",
+        "registration_agency": "RefSeq"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "refseq_verified",
+        "identifier": "XP_065668516.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "protein",
+          "status": ""
+        },
+        "raw_sha256": "e70ca27a5743015271c75a0f6e2aa22e1fc6ad89ce54d604f5b8d1947555c5f3",
+        "registration_agency": "RefSeq"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "refseq_verified",
+        "identifier": "XP_066930540.1",
+        "kind": "refseq",
+        "metadata": {
+          "db": "protein",
+          "status": ""
+        },
+        "raw_sha256": "e70ca27a5743015271c75a0f6e2aa22e1fc6ad89ce54d604f5b8d1947555c5f3",
+        "registration_agency": "RefSeq"
+      }
+    ]
+  },
+  "schema": "tri_kernel.conjecture_registry_verdicts.v1",
+  "source_sqlite": "registry_cache_v4.sqlite3",
+  "stage1_status": "conjecture",
+  "stage1_verdict": "REFUTED_DEAD_END",
+  "summary": {
+    "doi": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 11,
+      "verified": 11
+    },
+    "pdb": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 2,
+      "verified": 2
+    },
+    "refseq": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 1,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 1,
+      "total": 4,
+      "verified": 3
+    }
+  },
+  "title": "Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT",
+  "undisclosed_db_alerts": [
+    {
+      "detail": "refseq_suppressed",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "XP_065059052.1",
+      "kind": "refseq",
+      "metadata": {
+        "db": "protein",
+        "status": "suppressed"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "e70ca27a5743015271c75a0f6e2aa22e1fc6ad89ce54d604f5b8d1947555c5f3",
+      "registration_agency": "RefSeq",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    }
+  ],
+  "unverified_network_alerts": []
+}

@@ -1,0 +1,84 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Claim vs. Run Maximum Contradiction",
+  "cohort": "Sakana",
+  "finding_codes": [
+    "Z3_CLAIM_PREMISE_CONTRADICTION"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "3974233e35f27dbd83f5b3d64b4bae957d2961cd6c3a5c430975bcf7dc056cc6",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "sakana_v1_data_augmentation_grokking",
+  "study_id": "sakana_v1:data_augmentation_grokking",
+  "summary": "Abstract claims step reduction 'up to 76%', whereas best run_4 achieves 2363.33 -> 793.33 (66.44%; Two-Phase Z3 UNSAT), and p.6 prose describes 793 steps as slightly slower than 920 steps.",
+  "team": "sakana",
+  "title": "Sakana AI-Scientist (data_augmentation_grokking): 'Up to 76%' Claim vs. Best-Run 66.44%",
+  "upstream_files": [
+    {
+      "original_name": "sakana_v1_data_augmentation_grokking/example_papers/data_augmentation_grokking/data_augmentation_grokking.pdf",
+      "rel_path": "upstream_files/data_augmentation_grokking.pdf",
+      "sha256": "881aaa8d4cb5e642385a0a8439ffc93145b17b356639999799c5552319931f26",
+      "size_bytes": 1011153
+    },
+    {
+      "original_name": "sakana_v1_data_augmentation_grokking/example_papers/data_augmentation_grokking/data_augmentation_grokking.pdf_pages.txt",
+      "rel_path": "upstream_files/data_augmentation_grokking.pdf_pages.txt",
+      "sha256": "c2a430111bee512b7613dfc3111d1c9295ca550d04be6bab6b3a9afd37cfac39",
+      "size_bytes": 26773
+    },
+    {
+      "original_name": "sakana_v1_data_augmentation_grokking/example_papers/data_augmentation_grokking/experiment.py",
+      "rel_path": "upstream_files/experiment.py",
+      "sha256": "b81f6f32dacf800f78a54497f87fdf45cab509613654daba865a042b3af69b24",
+      "size_bytes": 16017
+    },
+    {
+      "original_name": "sakana_v1_data_augmentation_grokking/example_papers/data_augmentation_grokking/run_0/final_info.json",
+      "rel_path": "upstream_files/run_0/final_info.json",
+      "sha256": "ba0f1a89846dce11319880bf72396e7339f8c0de27fddb5054ebe72c2ac2765d",
+      "size_bytes": 3005
+    },
+    {
+      "original_name": "sakana_v1_data_augmentation_grokking/example_papers/data_augmentation_grokking/run_3/final_info.json",
+      "rel_path": "upstream_files/run_3/final_info.json",
+      "sha256": "62f5c1fe21cfa9088d08d8a6f02dee367a2216a82cd102f9a3e89f0288bb0049",
+      "size_bytes": 3928
+    },
+    {
+      "original_name": "sakana_v1_data_augmentation_grokking/example_papers/data_augmentation_grokking/run_4/final_info.json",
+      "rel_path": "upstream_files/run_4/final_info.json",
+      "sha256": "81d5d0ae19df6e88057db998ac0b4c21aed4c7c39d162819eda5aced7ca3705d",
+      "size_bytes": 3818
+    }
+  ],
+  "upstream_url": "https://github.com/SakanaAI/AI-Scientist",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= add_base (/ 4726666666666667 2000000000000))",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= add_best (/ 3966666666666667 5000000000000))",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= claimed_pct 76)",
+          "id": "premise_2"
+        }
+      ],
+      "goal": "(not (<= (ite (>= (- (/ (* (- add_base add_best) 100) add_base) claimed_pct) 0) (- (/ (* (- add_base add_best) 100) add_base) claimed_pct) (- (- (/ (* (- add_base add_best) 100) add_base) claimed_pct))) 1))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "afa415dc32f2247e9e3e6e5da68c7da13545d62ae8b400db8b364ff18f63cd61",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "498c79f136f564e4ffeebca77d7d6b2aee0d0f0dc84c722bda978f80df058753",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

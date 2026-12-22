@@ -1,0 +1,88 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Cross-Run Splicing & Relative-Gain Contradiction",
+  "cohort": "Sakana",
+  "finding_codes": [
+    "CROSS_ARTIFACT_NUMERIC_MISMATCH"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "40213f7c1b114ee89d9beacacfb69d7eccdc41c00b4d834b1f232aa0570e2b6d",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "sakana_v1_dual_expert_denoiser",
+  "study_id": "sakana_v1:dual_expert_denoiser",
+  "summary": "Abstract claims 6.2% (circle) and 3.1% (moons) KL reductions, contradicted by both Table-1 run_1 (+1.23% / +8.12%) and abstract dino=0.650 run_4 (circle worsens -30.83%; Two-Phase Z3 UNSAT).",
+  "team": "sakana",
+  "title": "Sakana AI-Scientist (dual_expert_denoiser): Claimed -6.2%/-3.1% KL Drops Contradicted by Bound Runs",
+  "upstream_files": [
+    {
+      "original_name": "sakana_v1_dual_expert_denoiser/example_papers/dual_expert_denoiser/dual_expert_denoiser.pdf",
+      "rel_path": "upstream_files/dual_expert_denoiser.pdf",
+      "sha256": "c831e596690a766111ffc89ad11714849d7981835fed1003169e66ca935a0347",
+      "size_bytes": 847653
+    },
+    {
+      "original_name": "sakana_v1_dual_expert_denoiser/example_papers/dual_expert_denoiser/dual_expert_denoiser.pdf_pages.txt",
+      "rel_path": "upstream_files/dual_expert_denoiser.pdf_pages.txt",
+      "sha256": "ff401499f0c0a80109415260b11b45a6d70d269ae28fac275e200ece7b41302e",
+      "size_bytes": 31790
+    },
+    {
+      "original_name": "sakana_v1_dual_expert_denoiser/example_papers/dual_expert_denoiser/experiment.py",
+      "rel_path": "upstream_files/experiment.py",
+      "sha256": "4ac483a67453e7d9f1969e039092ce2de59cacc3962f4393a39e13ad538e938b",
+      "size_bytes": 12466
+    },
+    {
+      "original_name": "sakana_v1_dual_expert_denoiser/example_papers/dual_expert_denoiser/run_0/final_info.json",
+      "rel_path": "upstream_files/run_0/final_info.json",
+      "sha256": "585c994e6954647df3d3311b9e86c5fda2723373973080bda7b3f3da3fd697f1",
+      "size_bytes": 669
+    },
+    {
+      "original_name": "sakana_v1_dual_expert_denoiser/example_papers/dual_expert_denoiser/run_1/final_info.json",
+      "rel_path": "upstream_files/run_1/final_info.json",
+      "sha256": "6116e17ae3b12b781c29d91e00948fd6cf87bcbf568f7465ae150dcc5a7bd547",
+      "size_bytes": 667
+    },
+    {
+      "original_name": "sakana_v1_dual_expert_denoiser/example_papers/dual_expert_denoiser/run_4/final_info.json",
+      "rel_path": "upstream_files/run_4/final_info.json",
+      "sha256": "83b3187b624efeef27e303b75d383d623fd3b3db62cc2af0b6ed0de240866300",
+      "size_bytes": 666
+    }
+  ],
+  "upstream_url": "https://github.com/SakanaAI/AI-Scientist",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= c0 (/ 4491352379452497 12500000000000000))",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= c1 (/ 3548752521015737 10000000000000000))",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= c4 (/ 23504777948486047 50000000000000000))",
+          "id": "premise_2"
+        },
+        {
+          "expr": "(= claimed_pct (/ 31 5))",
+          "id": "premise_3"
+        }
+      ],
+      "goal": "(not (or (<= (ite (>= (- (/ (* (- c0 c1) 100) c0) claimed_pct) 0) (- (/ (* (- c0 c1) 100) c0) claimed_pct) (- (- (/ (* (- c0 c1) 100) c0) claimed_pct))) (/ 1 2)) (<= (ite (>= (- (/ (* (- c0 c4) 100) c0) claimed_pct) 0) (- (/ (* (- c0 c4) 100) c0) claimed_pct) (- (- (/ (* (- c0 c4) 100) c0) claimed_pct))) (/ 1 2))))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "4429556256d98c699ed1db4dc43085d7db27e32a5683e95e7a5f125e4377778c",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "96f02c950a3ad5bdd134298a766b98baf54b1f0e2bd4a2dc1f6c9036350a3561",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

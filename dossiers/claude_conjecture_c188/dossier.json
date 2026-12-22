@@ -1,0 +1,68 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Silent Primary-Registry Staleness",
+  "cohort": "ClaudeConjectures",
+  "finding_codes": [
+    "PRIMARY_REGISTRY_ANCHOR_INACTIVE"
+  ],
+  "lean4_kernel_proved": true,
+  "lean4_proof": "lean4_proofs/proof_0.lean",
+  "lean4_proof_sha256": "d3d750e3f4dff067e2ce4e6218d69c4d5c69301b1f135f46fbda3e7bb866d5d9",
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "claude_conjecture_c188",
+  "study_id": "claude_conjecture:c188",
+  "summary": "6 of 8 cited natural-hairpin structural models (including 5 of 6 high-confidence pLDDT 91-97 models) return entryType: Inactive in UniProtKB without page staleness indicator (queried 2026-12-21).",
+  "team": "anthropic",
+  "title": "Claude Conjectures c188: 6/8 Natural-Hairpin UniProt Models Inactive (5/6 High-pLDDT)",
+  "upstream_files": [
+    {
+      "original_name": "claude_c188/page_188.json",
+      "rel_path": "upstream_files/claude_c188/page_188.json",
+      "sha256": "e1f3153c53cb3e4d0ee618ce471bda4bcb36938fcffd07843e51ecac04ea5d4b",
+      "size_bytes": 31425
+    },
+    {
+      "original_name": "claude_c188/registry_verdicts_188.json",
+      "rel_path": "upstream_files/claude_c188/registry_verdicts_188.json",
+      "sha256": "8395c502974615e29aa802ba125601110feb4487ea1057a20585ecd3110e86c3",
+      "size_bytes": 18769
+    }
+  ],
+  "upstream_url": "https://conjectures.claude.com/conjectures/c188",
+  "z3_proofs": [
+    {
+      "assumptions": [
+        {
+          "expr": "(= claimed_models 8)",
+          "id": "premise_0"
+        },
+        {
+          "expr": "(= active_models 2)",
+          "id": "premise_1"
+        },
+        {
+          "expr": "(= inactive_models 6)",
+          "id": "premise_2"
+        },
+        {
+          "expr": "(= confident_total 6)",
+          "id": "premise_3"
+        },
+        {
+          "expr": "(= confident_inactive 5)",
+          "id": "premise_4"
+        }
+      ],
+      "goal": "(not (and (= active_models claimed_models) (= confident_inactive 0)))",
+      "phase1_premise_non_vacuity": "sat",
+      "phase1_smt2": "z3_proofs/proof_0_phase1_premises.smt2",
+      "phase1_smt2_sha256": "ad8c56e472137513785510487708ca38826d4ff47460101b8d31d50c7814aa83",
+      "phase2_claim_contradiction": "unsat",
+      "phase2_smt2": "z3_proofs/proof_0_phase2_refutation.smt2",
+      "phase2_smt2_sha256": "8031dd3093f10a8549cc38699600327866e0c8448ba17519c856b0104ed0d613",
+      "schema": "qedcheck.z3_two_phase.v1"
+    }
+  ],
+  "z3_two_phase_proved": true
+}

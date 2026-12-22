@@ -1,0 +1,611 @@
+{
+  "conjecture_id": "33",
+  "records": {
+    "doi": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1016/j.str.2010.07.006",
+        "kind": "doi",
+        "metadata": {
+          "title": "Folding, DNA Recognition, and Function of GIY-YIG Endonucleases: Crystal Structures of R.Eco29kI",
+          "type": "journal-article",
+          "year": 2010
+        },
+        "raw_sha256": "dc0b35f9c494ee64d3085439ef4cc38c5bf63f87698c42ef1c92d47d97c50fda",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-023-38610-6",
+        "kind": "doi",
+        "metadata": {
+          "title": "Host transcriptomic plasticity and photosymbiotic fidelity underpin Pocillopora acclimatization across thermal regimes in the Pacific Ocean",
+          "type": "journal-article",
+          "year": 2023
+        },
+        "raw_sha256": "025068e4feb7ec820a8522291927581cc6c027f70b4c7e8a87b33786e3c4b0db",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41598-017-17484-x",
+        "kind": "doi",
+        "metadata": {
+          "title": "Comparative analysis of the genomes of Stylophora pistillata and Acropora digitifera provides evidence for extensive differences between species of corals",
+          "type": "journal-article",
+          "year": 2017
+        },
+        "raw_sha256": "7aae51665209fbe5f5d1a65a476bb4273f2a5b973cc5c6ab96039d756381cda7",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41598-019-39274-3",
+        "kind": "doi",
+        "metadata": {
+          "title": "Genome analysis of the rice coral Montipora capitata",
+          "type": "journal-article",
+          "year": 2019
+        },
+        "raw_sha256": "797fc34e7ad9b12b9760945737b349257551fa146bae4852307aa2026af7fedd",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/srep28579",
+        "kind": "doi",
+        "metadata": {
+          "title": "Expression and purification of the modification-dependent restriction enzyme BisI and its homologous enzymes",
+          "type": "journal-article",
+          "year": 2016
+        },
+        "raw_sha256": "5330290593c70ad5c8d498da210d0fbd8aebc3615dd4d5e0a10888a7596b76a7",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/nar/gkw221",
+        "kind": "doi",
+        "metadata": {
+          "title": "Transposons to toxins: the provenance, architecture and diversification of a widespread class of eukaryotic effectors",
+          "type": "journal-article",
+          "year": 2016
+        },
+        "raw_sha256": "2b20cbe18f7cd947258640718cc6dc08d3320199d810de5532ca3ed9653e0805",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/nar/gkz755",
+        "kind": "doi",
+        "metadata": {
+          "title": "A protein architecture guided screen for modification dependent restriction endonucleases",
+          "type": "journal-article",
+          "year": 2019
+        },
+        "raw_sha256": "b15f57b1932927ed906291a8da9b5aa6fdad7fdfe94230d98e7e92a632bd03c6",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1101/2022.12.12.520048",
+        "kind": "doi",
+        "metadata": {
+          "title": "Conservation of antiviral systems across domains of life reveals novel immune mechanisms in humans",
+          "type": "posted-content",
+          "year": 2022
+        },
+        "raw_sha256": "30b20d6432c2443374ce54c0fbca8848478dc32cbed85f6ccb764ea29723a96b",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1128/jvi.00554-25",
+        "kind": "doi",
+        "metadata": {
+          "title": "Mimivirus transcription and translation occur at well-defined locations within amoeba host cells",
+          "type": "journal-article",
+          "year": 2025
+        },
+        "raw_sha256": "76ec5e4cc96ab0ea5434826aebe73ba05e18b437d3c277b5bf6c12eb8c5c94db",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/1471-2148-11-316",
+        "kind": "doi",
+        "metadata": {
+          "title": "The ancient evolutionary origins of Scleractinia revealed by azooxanthellate corals",
+          "type": "journal-article",
+          "year": 2011
+        },
+        "raw_sha256": "417e72888eb610d94aeeb2f7b97c24db91800dc40713bba43f4d0bb409db19d4",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/1471-2164-7-98",
+        "kind": "doi",
+        "metadata": {
+          "title": "Phylogenomic analysis of the GIY-YIG nuclease superfamily",
+          "type": "journal-article",
+          "year": 2006
+        },
+        "raw_sha256": "58df8f56f5a90f61fc2f9c24966efeac6fa4349a8f031309c61cdb380eed763b",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/1472-6807-7-48",
+        "kind": "doi",
+        "metadata": {
+          "title": "Type II restriction endonuclease R.Eco29kI is a member of the GIY-YIG nuclease superfamily",
+          "type": "journal-article",
+          "year": 2007
+        },
+        "raw_sha256": "54353ecb1a7b8485d24bbca1017577abe37d787073fa8ee02c1d2fdd78bb6e0c",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/s12860-016-0102-z",
+        "kind": "doi",
+        "metadata": {
+          "title": "Nucleo-cytoplasmic shuttling of the endonuclease ankyrin repeats and LEM domain-containing protein 1 (Ankle1) is mediated by canonical nuclear export- and nuclear import signals",
+          "type": "journal-article",
+          "year": 2016
+        },
+        "raw_sha256": "6a85f0c8cee508e009a02105c5d98871125691887e146c819f44d1e7111fb942",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/s12862-022-02023-8",
+        "kind": "doi",
+        "metadata": {
+          "title": "Comparative genomics highlight the importance of lineage-specific gene families in evolutionary divergence of the coral genus, Montipora",
+          "type": "journal-article",
+          "year": 2022
+        },
+        "raw_sha256": "b6b53f724f98497d0c8289f373a090c074fd4d4f212476e7f4d78e81d19377dd",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/s13059-023-02960-7",
+        "kind": "doi",
+        "metadata": {
+          "title": "Pervasive tandem duplications and convergent evolution shape coral genomes",
+          "type": "journal-article",
+          "year": 2023
+        },
+        "raw_sha256": "6432e2ccabd5f4843d91ab6694532c6952e6b7f1a875bfda7dc25d3b57d2f3c3",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1186/s13059-024-03261-3",
+        "kind": "doi",
+        "metadata": {
+          "title": "Genome-wide distribution of 5-hydroxymethyluracil and chromatin accessibility in the Breviolum minutum genome",
+          "type": "journal-article",
+          "year": 2024
+        },
+        "raw_sha256": "f85912669edfb7e6264fb1708cb239e69a92af0cb15bf9d1efe5ca2806e4809d",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1371/journal.pbio.3002717",
+        "kind": "doi",
+        "metadata": {
+          "title": "The immune modules conserved across the tree of life: Towards a definition of ancestral immunity",
+          "type": "journal-article",
+          "year": 2024
+        },
+        "raw_sha256": "f5c474ae26ecb1e7ca15010b32861012db28d4bf6a1db709c612ad8a727d31bd",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.64898/2026.12.01.770533",
+        "kind": "doi",
+        "metadata": {
+          "title": "Homology to bacterial immunity enables systematic discovery of eukaryotic immune genes",
+          "type": "posted-content",
+          "year": 2026
+        },
+        "raw_sha256": "aa47a52822ce27dfb4a2815dea31c6ff4f14030bfdb98ad81456d059daa73083",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.7717/peerj.4054",
+        "kind": "doi",
+        "metadata": {
+          "title": "Coral-associated viral communities show high levels of diversity and host auxiliary functions",
+          "type": "journal-article",
+          "year": 2017
+        },
+        "raw_sha256": "3b6cc1606379e371a68d288ab849f7cf75bf0a59d9323b79e6d522b23d3f32f1",
+        "registration_agency": "Crossref"
+      }
+    ],
+    "ncbi_assembly": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_014529365.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cc6bd5df8004d2afdaf59428104464c3b3cb8c557e0cdab5be2819e3b93ec3ff",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_014634185.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cc6bd5df8004d2afdaf59428104464c3b3cb8c557e0cdab5be2819e3b93ec3ff",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_015252635.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cc6bd5df8004d2afdaf59428104464c3b3cb8c557e0cdab5be2819e3b93ec3ff",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_022457155.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9dfad0acdf06971595851890438828190c6bad47cc3dbe062791590f4d91e25e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_024322265.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "833d32dc0fc66aca8bfb3295fe084fc1567fad2328f0bd699f8aded28c5686e6",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_029204205.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "554a61aeea0bab1d2557870c737f812c70bcf5b0736e3107501bb24f696fe316",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_052402645.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "1bcdbd7832710f06400b2257cf7485f1b5c51ee937f180f7fe504b3ef7656018",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_900290455.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "72966a9d39251e7ebc6418f325fdb94b4f06e7f8464586f4f371474ac4f96be7",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_964199735.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "db17f421845acbac341932ee2753689e88b1791b983e8504f1bc0e814cb0a547",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_964330385.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "d8651a9197684802e79a774704ab391b63f20f675ce507a49675aa301ef13189",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_977012875.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "8f075bf3e926debaba4f8720e19f766b2bb3c76fc9940fe310dfdf23f36fae4e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_978143355.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "8f075bf3e926debaba4f8720e19f766b2bb3c76fc9940fe310dfdf23f36fae4e",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_988586325.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cd6d5e17a874fa010b8753c93fb58b40835fc50e9a94b4f2f771e8e88f0ef7e7",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_001417965.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "10060ba1b9703ba06103bba4c691069b533a07a6d727fcbf7dd989b4889d9578",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_002571385.2",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "10060ba1b9703ba06103bba4c691069b533a07a6d727fcbf7dd989b4889d9578",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "assembly_suppressed",
+        "identifier": "GCF_003704095.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "suppressed"
+        },
+        "raw_sha256": "cac042edccb2b6718e9f29519b70d1e4068ee8b529e452e3348a7146c2a0d278",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCF_036669915.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "9b1719b89f00307ecc61e4a1b50ed1c75254b176dc40b95a115f148c4d7f8461",
+        "registration_agency": "NCBI"
+      }
+    ],
+    "pdb": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "pdb_entry_200",
+        "identifier": "3NIC",
+        "kind": "pdb",
+        "metadata": {},
+        "raw_sha256": "a1065af724fcd407fd17597a02a3ff92c152ff5c99fdc2722e64852ddffd4fc0",
+        "registration_agency": "RCSB_PDB"
+      }
+    ],
+    "uniprot": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB unreviewed (TrEMBL)",
+        "identifier": "A0A2B4RYT1",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB unreviewed (TrEMBL)"
+        },
+        "raw_sha256": "26885245cc519dd4dc287bd527454fea0363ac1781fe52fb5c1ff6295830d698",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB unreviewed (TrEMBL)",
+        "identifier": "A0A2B4S161",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB unreviewed (TrEMBL)"
+        },
+        "raw_sha256": "876e30a4e801b8a281848a01cc9a797b83a588a652f73a83119c4ead54cae9b4",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB unreviewed (TrEMBL)",
+        "identifier": "A0A2B4S1X0",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB unreviewed (TrEMBL)"
+        },
+        "raw_sha256": "8efbae627214ee91d82f1484bf5335dbfef14edb34a33167b294d36f4695c108",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB unreviewed (TrEMBL)",
+        "identifier": "A0A3M6UGL8",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB unreviewed (TrEMBL)"
+        },
+        "raw_sha256": "6020202d7ed0991433a78922843d6a66180963a7fdabd5e6618cb049ea1a0100",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB unreviewed (TrEMBL)",
+        "identifier": "A0A9X0CUI3",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB unreviewed (TrEMBL)"
+        },
+        "raw_sha256": "8c6405f90efcf1df260e6f3be6b92d706b32fba8fbf6ee750b943fc0912d537e",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB unreviewed (TrEMBL)",
+        "identifier": "A0AAU9X3U9",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB unreviewed (TrEMBL)"
+        },
+        "raw_sha256": "e4da479d222507ee639a0ce3d867126917ba15813d624700d60d8cacf0d4f641",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "entryType:UniProtKB reviewed (Swiss-Prot)",
+        "identifier": "Q46944",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "UniProtKB reviewed (Swiss-Prot)"
+        },
+        "raw_sha256": "9c2180cf8014209a17f8a8bc6610f8376eb3dc909d57546f7da37259a41e7fec",
+        "registration_agency": "UniProt"
+      }
+    ]
+  },
+  "schema": "tri_kernel.conjecture_registry_verdicts.v1",
+  "source_sqlite": "registry_cache_v4.sqlite3",
+  "stage1_status": "finding",
+  "stage1_verdict": "CORROBORATED_PRELIM",
+  "summary": {
+    "doi": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 19,
+      "verified": 19
+    },
+    "ncbi_assembly": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 2,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 2,
+      "total": 17,
+      "verified": 15
+    },
+    "pdb": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 1,
+      "verified": 1
+    },
+    "uniprot": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 7,
+      "verified": 7
+    }
+  },
+  "title": "Some stony corals may encode catalytically active homologs of the bacterial restriction enzyme Eco29kI",
+  "undisclosed_db_alerts": [],
+  "unverified_network_alerts": []
+}

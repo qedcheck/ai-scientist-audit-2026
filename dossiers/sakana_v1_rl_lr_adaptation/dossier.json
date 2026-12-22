@@ -1,0 +1,85 @@
+{
+  "audited_date_utc": "2026-12-21",
+  "category": "Unit Scale (60x), SEM/N & Ablation Direction Drift",
+  "cohort": "Sakana",
+  "finding_codes": [
+    "UNIT_SCALE_MISMATCH",
+    "SEM_DIVIDED_BY_N_NOT_SQRT_N",
+    "CAUSAL_ABLATION_DIRECTION_INVERTED"
+  ],
+  "lean4_kernel_proved": false,
+  "lean4_proof": null,
+  "lean4_proof_sha256": null,
+  "schema": "qedcheck.public_audit_dossier.v1",
+  "scope_note": "Deterministic artifact-level discrepancy observed in publicly released files as of 2026-12-21. Findings report verifiable cross-artifact mismatches or external-registry status changes; they require human review and do not assert author intent.",
+  "slug": "sakana_v1_rl_lr_adaptation",
+  "study_id": "sakana_v1:rl_lr_adaptation",
+  "summary": "experiment.py#L611 records elapsed wall-clock seconds (77.27 s) while Table 1 labels the column '(mins)' (60x scale discrepancy), L700 divides standard deviation by N rather than sqrt(N), and shakespeare_char validation loss worsens (1.465476 -> 1.466485) despite prose claiming consistent improvement.",
+  "team": "sakana",
+  "title": "Sakana AI-Scientist (rl_lr_adaptation): 77.27 Seconds Labeled as Minutes (60x) & SEM/N",
+  "upstream_files": [
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/run_5.py",
+      "rel_path": "upstream_files/run_5.py",
+      "sha256": "7d24c1d33e25d616f520132a01eb8ca0ba2d3f46c0ac0c9c8a6de61ce2ed8bc3",
+      "size_bytes": 28841
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/run_5.py",
+      "rel_path": "upstream_files/dup_2_run_5.py",
+      "sha256": "7d24c1d33e25d616f520132a01eb8ca0ba2d3f46c0ac0c9c8a6de61ce2ed8bc3",
+      "size_bytes": 28841
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/rl_lr_adaptation.pdf",
+      "rel_path": "upstream_files/rl_lr_adaptation.pdf",
+      "sha256": "2ee8929392a8110825a13a9cacec22553f965961b458fbb76da80b66584d05f7",
+      "size_bytes": 436104
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/rl_lr_adaptation.pdf_pages.txt",
+      "rel_path": "upstream_files/rl_lr_adaptation.pdf_pages.txt",
+      "sha256": "6b64c6e7440f06f5016709b6d5b32ebe5e7c83422b521301a1b54beb8ede4252",
+      "size_bytes": 21556
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/run_0/final_info.json",
+      "rel_path": "upstream_files/run_0/final_info.json",
+      "sha256": "89f608a1d384be86be7850c10cf5c0b6c124bc273f95a2c6233251d807a7af2e",
+      "size_bytes": 2071
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/run_1.py",
+      "rel_path": "upstream_files/run_1.py",
+      "sha256": "389143afe7842cb84b73afaed8466165db1680cd6d0a551c8672c534f78e6cee",
+      "size_bytes": 28820
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/run_1/final_info.json",
+      "rel_path": "upstream_files/run_1/final_info.json",
+      "sha256": "8ad62caf473bc19e6a29282f265c9e3d5007c78253535e0a4a574d4021c43e9e",
+      "size_bytes": 1920
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/run_2.py",
+      "rel_path": "upstream_files/run_2.py",
+      "sha256": "702c2a9aad6c5f636317a86dce15f501e7d63f7b2c9fa1c0b332777aec22a50a",
+      "size_bytes": 28820
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/run_5.py",
+      "rel_path": "upstream_files/dup_9_run_5.py",
+      "sha256": "7d24c1d33e25d616f520132a01eb8ca0ba2d3f46c0ac0c9c8a6de61ce2ed8bc3",
+      "size_bytes": 28841
+    },
+    {
+      "original_name": "sakana_v1_rl_lr_adaptation/example_papers/rl_lr_adaptation/run_5.py",
+      "rel_path": "upstream_files/dup_10_run_5.py",
+      "sha256": "7d24c1d33e25d616f520132a01eb8ca0ba2d3f46c0ac0c9c8a6de61ce2ed8bc3",
+      "size_bytes": 28841
+    }
+  ],
+  "upstream_url": "https://github.com/SakanaAI/AI-Scientist",
+  "z3_proofs": [],
+  "z3_two_phase_proved": false
+}

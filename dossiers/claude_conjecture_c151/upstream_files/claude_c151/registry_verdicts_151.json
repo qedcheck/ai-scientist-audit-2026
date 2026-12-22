@@ -1,0 +1,618 @@
+{
+  "conjecture_id": "151",
+  "records": {
+    "doi": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41467-019-12171-z",
+        "kind": "doi",
+        "metadata": {
+          "title": "The distinction of CPR bacteria from other bacteria based on protein family content",
+          "type": "journal-article",
+          "year": 2019
+        },
+        "raw_sha256": "09d25c4c9bc1a45ad41fd0e2f1163b541642c61892c2f78dd90c43128cd7bd48",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1038/s41598-020-76348-z",
+        "kind": "doi",
+        "metadata": {
+          "title": "Morphology, ultrastructure, genomics, and phylogeny of Euplotes vanleeuwenhoeki sp. nov. and its ultra-reduced endosymbiont “Candidatus Pinguicoccus supinus” sp. nov.",
+          "type": "journal-article",
+          "year": 2020
+        },
+        "raw_sha256": "52319cb308b158e696d6be81fe0293f7ab1f772ac19f4f54d1313c994dd813f4",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.121009498",
+        "kind": "doi",
+        "metadata": {
+          "title": "Interaction of the β sliding clamp with MutS, ligase, and DNA polymerase I",
+          "type": "journal-article",
+          "year": 2001
+        },
+        "raw_sha256": "c4ae31c47acf228e154e4823bdb784f8b4b6267021ef312f8746e7c971e624d9",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1073/pnas.94.2.479",
+        "kind": "doi",
+        "metadata": {
+          "title": "The thioredoxin binding domain of bacteriophage T7 DNA polymerase confers processivity on\n                    <i>Escherichia coli</i>\n                    DNA polymerase I",
+          "type": "journal-article",
+          "year": 1997
+        },
+        "raw_sha256": "c346023a078f8b092b374ca7c7b208964a0750aada9350094fbd13f9461c09b5",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/molbev/mst078",
+        "kind": "doi",
+        "metadata": {
+          "title": "Lateral Gene Transfer of Family A DNA Polymerases between Thermophilic Viruses, Aquificae, and Apicomplexa",
+          "type": "journal-article",
+          "year": 2013
+        },
+        "raw_sha256": "cd922da47118504d3d5a465df7141167e8548e4717f11b039a4a827c1505b054",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/nar/27.17.3389",
+        "kind": "doi",
+        "metadata": {
+          "title": "Did DNA replication evolve twice independently?",
+          "type": "journal-article",
+          "year": 1999
+        },
+        "raw_sha256": "c5a286ce79e7945639205b150b6227366e6e6e9ba038982260f229935f2d45f5",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/nar/gkad242",
+        "kind": "doi",
+        "metadata": {
+          "title": "Reclassification of family A DNA polymerases reveals novel functional subfamilies and distinctive structural features",
+          "type": "journal-article",
+          "year": 2023
+        },
+        "raw_sha256": "cd01a7e917d5ba701ac8af39235f1fd60f81bb9027484304363c0f253b5ff5dd",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/nar/gkag133",
+        "kind": "doi",
+        "metadata": {
+          "title": "Diversity and distribution of bacterial DNA polymerases",
+          "type": "journal-article",
+          "year": 2026
+        },
+        "raw_sha256": "3810a9265dd22a74587456c08a896a53ea60db48d3cddd5b48e24dde19598b40",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1093/nar/gkt900",
+        "kind": "doi",
+        "metadata": {
+          "title": "Comprehensive analysis of DNA polymerase III α subunits and their homologs in bacterial genomes",
+          "type": "journal-article",
+          "year": 2014
+        },
+        "raw_sha256": "3477af8df02e23b51d32afdbb8d0af16b68f90758d6e6d78a58f1fc5f7f14f2b",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1101/2024.04.26.591309",
+        "kind": "doi",
+        "metadata": {
+          "title": "Jumping DNA polymerases in bacteriophages",
+          "type": "posted-content",
+          "year": 2024
+        },
+        "raw_sha256": "0f5c8fa20754e48cd7565351a95d1689934462863475a09830d6afb02a5bf8a6",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1128/jb.171.6.3139-3143.1989",
+        "kind": "doi",
+        "metadata": {
+          "title": "Suppression of dnaE nonsense mutations by pcbA1",
+          "type": "journal-article",
+          "year": 1989
+        },
+        "raw_sha256": "4f0347d84b291bfdf3ad7d5ab4b8ed8995bb67b79f52e2b668f7f0b3c68077f5",
+        "registration_agency": "Crossref"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "crossref_200",
+        "identifier": "10.1128/mbio.00708-13",
+        "kind": "doi",
+        "metadata": {
+          "title": "Small Genomes and Sparse Metabolisms of Sediment-Associated Bacteria from Four Candidate Phyla",
+          "type": "journal-article",
+          "year": 2013
+        },
+        "raw_sha256": "e25fdabc407ae044b98242103f1ca14fbc5922c74ef1e0d8ecf28546b20f8692",
+        "registration_agency": "Crossref"
+      }
+    ],
+    "ncbi_assembly": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_000503835.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Complete Genome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "f40573f617453d0db1e2cabe7e3782e9f45322634a348389bcab1a0b6719fc75",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_001029735.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Complete Genome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "f40573f617453d0db1e2cabe7e3782e9f45322634a348389bcab1a0b6719fc75",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_001773215.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "a27d27f61baeebc6c35eb630ac31495a76aabfa65bb8bf0b9940cef99c5c5f56",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_001773295.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "a27d27f61baeebc6c35eb630ac31495a76aabfa65bb8bf0b9940cef99c5c5f56",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_012798115.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cc6bd5df8004d2afdaf59428104464c3b3cb8c557e0cdab5be2819e3b93ec3ff",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_014729135.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "cc6bd5df8004d2afdaf59428104464c3b3cb8c557e0cdab5be2819e3b93ec3ff",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_018896215.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "4c76c897a5525c3c67ab05764ed3dacf7eebf94e32231a78142f56e8e7e949fd",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_020429845.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "30638c8e2bd5c785c2e9874fad54ed0385664840b776c8e9805fb850ceaea1ee",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_020631855.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "30638c8e2bd5c785c2e9874fad54ed0385664840b776c8e9805fb850ceaea1ee",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_040876265.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "145b3eb1441983e6c7d030e07dd99d9792811fa9af92785f4b10e2e8ea10f31c",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_041659805.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "4d436f751a94820f5a160c1cd9dd0e0232df1e54eae287169b36620f1c331737",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_049322215.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Contig",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "f0369eb30bbf7c58736675d972f816a5ace9a29bc22c587ea149c233338bb151",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_964387275.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "d8651a9197684802e79a774704ab391b63f20f675ce507a49675aa301ef13189",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_964540135.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "6e9c3924e5b9d96dbe30d4ba434ed0b6c281d00e76c023738b01c785bc7177db",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_964563965.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Scaffold",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "6e9c3924e5b9d96dbe30d4ba434ed0b6c281d00e76c023738b01c785bc7177db",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_965230915.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "d1bf186d0d3b8e6f6b6436806cf3f9196468ad5e71c38f857f460ea062905f71",
+        "registration_agency": "NCBI"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "assembly_verified",
+        "identifier": "GCA_965231125.1",
+        "kind": "ncbi_assembly",
+        "metadata": {
+          "assembly_level": "Chromosome",
+          "assembly_status": "current"
+        },
+        "raw_sha256": "d1bf186d0d3b8e6f6b6436806cf3f9196468ad5e71c38f857f460ea062905f71",
+        "registration_agency": "NCBI"
+      }
+    ],
+    "pdb": [
+      {
+        "cache_status": "VERIFIED",
+        "detail": "pdb_entry_200",
+        "identifier": "2HNH",
+        "kind": "pdb",
+        "metadata": {},
+        "raw_sha256": "23713f1e955a41fb4171898d8436e76736f2847b6f365e8da64752f05981c78c",
+        "registration_agency": "RCSB_PDB"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "pdb_entry_200",
+        "identifier": "2HPI",
+        "kind": "pdb",
+        "metadata": {},
+        "raw_sha256": "06a375408afd24b3f2e2f4aeef8e62efcc8a23df36376ee0f42bf9bbb61f50c3",
+        "registration_agency": "RCSB_PDB"
+      },
+      {
+        "cache_status": "VERIFIED",
+        "detail": "pdb_entry_200",
+        "identifier": "3F2B",
+        "kind": "pdb",
+        "metadata": {},
+        "raw_sha256": "fb5ffd6d5e63617732a8fe2ec194774bd269088f253e14775b663f6d31c79b38",
+        "registration_agency": "RCSB_PDB"
+      }
+    ],
+    "uniprot": [
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A0G1D4G7",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "d31c30fc878237f57eac025d4051b5f387e1ad2f748711cea996842001990076",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A1F4X3X6",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "0f8de67d3f81f9149abb40836f0b11e2444aa1a02071cccf5ce5bf4905ec20c4",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A2M7X4C9",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "b60428f788efb99cf2c215e4b5282232bafeca85d8c472a549413195957c562c",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A2M8EKP3",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "57dc35e768120ecc8d4f36527254006a041b8e6cc526f99d7504418f5665dba8",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A955LKY4",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "46bd7c9cfe0a01a28c81fc61e40002f9790ca6ba8dccb0178b2af5b7d1cc4358",
+        "registration_agency": "UniProt"
+      },
+      {
+        "cache_status": "REFUTED_SUPPRESSED_OR_WITHDRAWN",
+        "detail": "entryType:Inactive",
+        "identifier": "A0A955LVL1",
+        "kind": "uniprot",
+        "metadata": {
+          "entryType": "Inactive"
+        },
+        "raw_sha256": "94d2b1c13eeb15e9d2ac9c42e4a088d5c0798cc22394058caea6c375437a5609",
+        "registration_agency": "UniProt"
+      }
+    ]
+  },
+  "schema": "tri_kernel.conjecture_registry_verdicts.v1",
+  "source_sqlite": "registry_cache_v4.sqlite3",
+  "stage1_status": "conjecture",
+  "stage1_verdict": "REFUTED_DEAD_END",
+  "summary": {
+    "doi": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 12,
+      "verified": 12
+    },
+    "ncbi_assembly": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 17,
+      "verified": 17
+    },
+    "pdb": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 0,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 0,
+      "total": 3,
+      "verified": 3
+    },
+    "uniprot": {
+      "confounded_atypical": 0,
+      "detail_assembly_missing": 0,
+      "detail_assembly_suppressed": 0,
+      "detail_refseq_replaced": 0,
+      "detail_refseq_suppressed": 0,
+      "detail_uniprot_inactive": 6,
+      "not_in_cache": 0,
+      "refuted_not_found": 0,
+      "refuted_suppressed_or_withdrawn": 6,
+      "total": 6,
+      "verified": 0
+    }
+  },
+  "title": "Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE",
+  "undisclosed_db_alerts": [
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A0G1D4G7",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "d31c30fc878237f57eac025d4051b5f387e1ad2f748711cea996842001990076",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A1F4X3X6",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "0f8de67d3f81f9149abb40836f0b11e2444aa1a02071cccf5ce5bf4905ec20c4",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A2M7X4C9",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "b60428f788efb99cf2c215e4b5282232bafeca85d8c472a549413195957c562c",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A2M8EKP3",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "57dc35e768120ecc8d4f36527254006a041b8e6cc526f99d7504418f5665dba8",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A955LKY4",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "46bd7c9cfe0a01a28c81fc61e40002f9790ca6ba8dccb0178b2af5b7d1cc4358",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    },
+    {
+      "detail": "entryType:Inactive",
+      "disclosed_in_page": false,
+      "disclosure_state": "not_found_in_inspected_scope",
+      "finding_class": "EXTERNAL_LITERATURE_OR_DB_CAVEAT",
+      "identifier": "A0A955LVL1",
+      "kind": "uniprot",
+      "metadata": {
+        "entryType": "Inactive"
+      },
+      "provenance": "EXTERNAL_PRIMARY_DATABASE",
+      "raw_sha256": "94d2b1c13eeb15e9d2ac9c42e4a088d5c0798cc22394058caea6c375437a5609",
+      "registration_agency": "UniProt",
+      "status": "REFUTED_SUPPRESSED_OR_WITHDRAWN"
+    }
+  ],
+  "unverified_network_alerts": []
+}
