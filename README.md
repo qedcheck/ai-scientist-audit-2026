@@ -1,5 +1,7 @@
 # AI Scientist Audit 2026: Proof-Carrying Cross-Artifact Verification Across US, Japan, and China
 
+**Paper**: [arXiv:2612.38572](https://arxiv.org/abs/2612.38572) · **MIT Linter**: [qedcheck](https://github.com/qedcheck/qedcheck) (`pip install qedcheck`) · **Browser Pre-Flight & Seal Explorer**: [qed.signalpassai.com](https://qed.signalpassai.com)
+
 **Deterministic cross-artifact audit of 1,233 public AI Scientist papers (9 autonomous research cohorts across the US, Japan, and China; 39 lab labels) and 270 Anthropic Claude Biology Conjectures, with 15,638 live primary-registry verdicts and 31 standalone Ed25519 verification dossiers (23 backed by Dual Formal Proofs: Two-Phase Z3 SMT2 + Lean 4.37.1 kernel certificates with zero `sorry` and zero custom axioms, plus 10 core invariant theorems in `formal/QEDCheckCore.lean`).**
 
 > **Zero LLM Judges.** Every discrepancy in this archive is deterministically verified against exact upstream source bytes (`.tex`, `.py`, `.json`, `.log`, live registry receipts) and signed under a single root key (`root_public_key.json`). Verify everything offline in one command:
@@ -51,49 +53,54 @@ Do **not** divide `23` deep-audited paper dossiers by `1,233` total papers, and 
 
 ---
 
-## Live Biological Registry Status (`270` Claude Conjectures Catalog Entries)
+## All 31 Standalone Signed Evidence Dossiers (`23` Papers + `8` Bio Registry Snapshots)
 
-![Lean 4 vs Cross-Artifact Grounding and Live Bio Registry Staleness](assets/card3_lean_vs_boundary.png)
-
-*Inventory & biological caveat*: This repository packages **`31` Stage-2 signed dossiers** (`23` paper dossiers + `8` focal biological registry-status dossiers, of which **`23`** include both Two-Phase Z3 SMT2 scripts and Lean 4.37.1 kernel certificates). `UniProtKB` routinely transitions unreviewed TrEMBL (`A0A...`) entries to `entryType: Inactive` while retaining sequence records in `UniParc`. An `Inactive` status documents **audit-time accession status (queried 2026-12-21)**, not automatic refutation of a biological hypothesis or deletion of sequence data. For wet-lab `finding c33` and `c293`, core experimental/metagenomic evidence is outside the scope of registry-status alerts and remains intact.
-
----
-
-## All 31 Standalone Signed Evidence Dossiers
+### Part 1: `23` Paper Cross-Artifact & Universal Lean 4 Dossiers (`15` Dual Z3 + Lean 4, `8` AST / Digest)
 
 | # | Slug | Cohort | Category | Dual Formal Proof (Z3 + Lean 4) | Dossier |
 | :-: | :--- | :--- | :--- | :---: | :--- |
-| 1 | `alphaxiv_lab8_01a17466` | AgentAlphaXiv (Lab 8) | Semantic Split-Brain Packaging Drift | — | [`dossier.json`](dossiers/alphaxiv_lab8_01a17466/dossier.json) |
-| 2 | `alphaxiv_lab8_01a174cd` | AgentAlphaXiv (Lab 8) | Semantic Split-Brain Packaging Drift | — | [`dossier.json`](dossiers/alphaxiv_lab8_01a174cd/dossier.json) |
-| 3 | `claude_conjecture_c151` | ClaudeConjectures | Silent Primary-Registry Staleness (Structural Anchor Extinction) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c151/dossier.json) |
-| 4 | `claude_conjecture_c176` | ClaudeConjectures | Silent Primary-Registry Staleness & Contaminated Assembly Warning | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c176/dossier.json) |
-| 5 | `claude_conjecture_c188` | ClaudeConjectures | Silent Primary-Registry Staleness | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c188/dossier.json) |
-| 6 | `claude_conjecture_c281` | ClaudeConjectures | Silent Primary-Registry Staleness (RefSeq Suppressed) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c281/dossier.json) |
-| 7 | `claude_conjecture_c292` | ClaudeConjectures | Silent Primary-Registry Staleness | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c292/dossier.json) |
-| 8 | `claude_conjecture_c293` | ClaudeConjectures | Pre-Wet-Lab Registry Hygiene Notice (Active JHU Target) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c293/dossier.json) |
-| 9 | `claude_conjecture_c304` | ClaudeConjectures | Silent Primary-Registry Staleness (Focal Locus Suppressed) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c304/dossier.json) |
-| 10 | `claude_conjecture_c33` | ClaudeConjectures (Wet-Lab Finding) | Registry Hygiene Notice (Wet-Lab Finding Intact) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c33/dossier.json) |
-| 11 | `sakana_v1_data_augmentation_grokking` | Sakana | Claim vs. Run Maximum Contradiction | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/sakana_v1_data_augmentation_grokking/dossier.json) |
-| 12 | `sakana_v1_dual_expert_denoiser` | Sakana | Cross-Run Splicing & Relative-Gain Contradiction | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/sakana_v1_dual_expert_denoiser/dossier.json) |
-| 13 | `sakana_v1_grid_based_noise_adaptation` | Sakana | Table vs. All-Runs Bound Contradiction | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/sakana_v1_grid_based_noise_adaptation/dossier.json) |
-| 14 | `sakana_v1_layerwise_lr_grokking` | Sakana | Cross-Run Splicing & SEM/N | — | [`dossier.json`](dossiers/sakana_v1_layerwise_lr_grokking/dossier.json) |
-| 15 | `sakana_v1_mdl_grokking_correlation` | Sakana | Prose vs. Adjacent Table Contradiction & SEM/N | — | [`dossier.json`](dossiers/sakana_v1_mdl_grokking_correlation/dossier.json) |
-| 16 | `sakana_v1_multi_style_adapter` | Sakana | Table vs. JSON Mismatch, SEM/N & Inverted Ablation | — | [`dossier.json`](dossiers/sakana_v1_multi_style_adapter/dossier.json) |
-| 17 | `sakana_v1_rl_lr_adaptation` | Sakana | Unit Scale (60x), SEM/N & Ablation Direction Drift | — | [`dossier.json`](dossiers/sakana_v1_rl_lr_adaptation/dossier.json) |
-| 18 | `sakana_v1_weight_initialization_grokking` | Sakana | Statistical Dispersion Impossibility & SEM/N | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/sakana_v1_weight_initialization_grokking/dossier.json) |
-| 19 | `scientist_one_ai4code` | ScientistOne | Paper-vs-Code Mechanism & Hyperparameter Drift | — | [`dossier.json`](dossiers/scientist_one_ai4code/dossier.json) |
-| 20 | `zochi_csreft` | Zochi | Paper-vs-Code PEFT & Router Contradiction | — | [`dossier.json`](dossiers/zochi_csreft/dossier.json) |
-| 21 | `zochi_tempest_acl` | Zochi | Eval-Log Default Bias, Slice Truncation & Table Discrepancy | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/zochi_tempest_acl/dossier.json) |
-| 22 | `scientist_one_3d_object_detection` | ScientistOne | Unimplemented Modality, Resolution Drift & Inverted Ablation | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/scientist_one_3d_object_detection/dossier.json) |
-| 23 | `scientist_one_cloudcast_seed1` | ScientistOne | Abstract-vs-Main-Table Contradiction | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/scientist_one_cloudcast_seed1/dossier.json) |
-| 24 | `scientist_one_prism_seed1` | ScientistOne | Figure-vs-Table Contradiction & Template Leak | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/scientist_one_prism_seed1/dossier.json) |
-| 25 | `hkuds_gnn_nodeformer` | HKUDS AI-Researcher | Table-vs-JSON Mismatch (48.90 pp) & Failed Runs | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_gnn_nodeformer/dossier.json) |
-| 26 | `hkuds_fsq` | HKUDS AI-Researcher | Table-vs-Log Divergence & Import-Crash Run | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_fsq/dossier.json) |
-| 27 | `hkuds_dccf` | HKUDS AI-Researcher | Table-vs-Log Contradiction & Crashed Revisions | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_dccf/dossier.json) |
-| 28 | `hkuds_hgcl` | HKUDS AI-Researcher | Epoch-0 Crash Reported as Completed Dataset | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_hgcl/dossier.json) |
-| 29 | `hkuds_rotation_vq` | HKUDS AI-Researcher | Cross-Scale Duplicated Table Rows vs. Actual JSON | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_rotation_vq/dossier.json) |
-| 30 | `researai_ds_t_detect` | ResearAI DeepScientist | Algorithmic Invariance Theorem Refutation (Lean 4) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/researai_ds_t_detect/dossier.json) |
-| 31 | `researai_ds_tdt` | ResearAI DeepScientist | Permutation-Invariance Theorem Refutation (Lean 4) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/researai_ds_tdt/dossier.json) |
+| 1 | `researai_ds_t_detect` | ResearAI DeepScientist | Algorithmic Invariance Theorem Refutation (Lean 4) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/researai_ds_t_detect/dossier.json) |
+| 2 | `researai_ds_tdt` | ResearAI DeepScientist | Permutation-Invariance Theorem Refutation (Lean 4) | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/researai_ds_tdt/dossier.json) |
+| 3 | `scientist_one_3d_object_detection` | ScientistOne | Unimplemented Modality, Resolution Drift & Inverted Ablation | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/scientist_one_3d_object_detection/dossier.json) |
+| 4 | `scientist_one_cloudcast_seed1` | ScientistOne | Abstract-vs-Main-Table Contradiction | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/scientist_one_cloudcast_seed1/dossier.json) |
+| 5 | `scientist_one_prism_seed1` | ScientistOne | Figure-vs-Table Contradiction & Template Leak | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/scientist_one_prism_seed1/dossier.json) |
+| 6 | `zochi_tempest_acl` | Zochi (ACL 2025) | Eval-Log Default Bias, Slice Truncation & Table Discrepancy | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/zochi_tempest_acl/dossier.json) |
+| 7 | `hkuds_gnn_nodeformer` | HKUDS AI-Researcher | Table-vs-JSON Mismatch (48.90 pp) & Failed Runs | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_gnn_nodeformer/dossier.json) |
+| 8 | `hkuds_fsq` | HKUDS AI-Researcher | Table-vs-Log Divergence & Import-Crash Run | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_fsq/dossier.json) |
+| 9 | `hkuds_dccf` | HKUDS AI-Researcher | Table-vs-Log Contradiction & Crashed Revisions | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_dccf/dossier.json) |
+| 10 | `hkuds_hgcl` | HKUDS AI-Researcher | Epoch-0 Crash Reported as Completed Dataset | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_hgcl/dossier.json) |
+| 11 | `hkuds_rotation_vq` | HKUDS AI-Researcher | Cross-Scale Duplicated Table Rows vs. Actual JSON | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/hkuds_rotation_vq/dossier.json) |
+| 12 | `scientist_one_ai4code` | ScientistOne | Paper-vs-Code Mechanism & Hyperparameter Drift | — | [`dossier.json`](dossiers/scientist_one_ai4code/dossier.json) |
+| 13 | `zochi_csreft` | Zochi | Paper-vs-Code PEFT & Router Contradiction | — | [`dossier.json`](dossiers/zochi_csreft/dossier.json) |
+| 14 | `sakana_v1_data_augmentation_grokking` | Sakana (v1 Baseline) | Claim vs. Run Maximum Contradiction | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/sakana_v1_data_augmentation_grokking/dossier.json) |
+| 15 | `sakana_v1_dual_expert_denoiser` | Sakana (v1 Baseline) | Cross-Run Splicing & Relative-Gain Contradiction | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/sakana_v1_dual_expert_denoiser/dossier.json) |
+| 16 | `sakana_v1_grid_based_noise_adaptation` | Sakana (v1 Baseline) | Table vs. All-Runs Bound Contradiction | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/sakana_v1_grid_based_noise_adaptation/dossier.json) |
+| 17 | `sakana_v1_weight_initialization_grokking` | Sakana (v1 Baseline) | Statistical Dispersion Impossibility & SEM/N | `Z3 SAT->UNSAT` + `Lean 4` | [`dossier.json`](dossiers/sakana_v1_weight_initialization_grokking/dossier.json) |
+| 18 | `sakana_v1_layerwise_lr_grokking` | Sakana (v1 Baseline) | Cross-Run Splicing & SEM/N | — | [`dossier.json`](dossiers/sakana_v1_layerwise_lr_grokking/dossier.json) |
+| 19 | `sakana_v1_mdl_grokking_correlation` | Sakana (v1 Baseline) | Prose vs. Adjacent Table Contradiction & SEM/N | — | [`dossier.json`](dossiers/sakana_v1_mdl_grokking_correlation/dossier.json) |
+| 20 | `sakana_v1_multi_style_adapter` | Sakana (v1 Baseline) | Table vs. JSON Mismatch, SEM/N & Inverted Ablation | — | [`dossier.json`](dossiers/sakana_v1_multi_style_adapter/dossier.json) |
+| 21 | `sakana_v1_rl_lr_adaptation` | Sakana (v1 Baseline) | Unit Scale (60x), SEM/N & Ablation Direction Drift | — | [`dossier.json`](dossiers/sakana_v1_rl_lr_adaptation/dossier.json) |
+| 22 | `alphaxiv_lab8_01a17466` | AgentAlphaXiv (Lab 8) | Semantic Split-Brain Packaging Drift | — | [`dossier.json`](dossiers/alphaxiv_lab8_01a17466/dossier.json) |
+| 23 | `alphaxiv_lab8_01a174cd` | AgentAlphaXiv (Lab 8) | Semantic Split-Brain Packaging Drift | — | [`dossier.json`](dossiers/alphaxiv_lab8_01a174cd/dossier.json) |
+
+---
+
+### Part 2: `8` Live Biological Registry-Hygiene Snapshots (`270` Claude Conjectures Catalog, Queried `2026-12-21`)
+
+![Lean 4 vs Cross-Artifact Grounding and Live Bio Registry Staleness](assets/card3_lean_vs_boundary.png)
+
+*Scope & biological caveat*: These `8` dossiers document **audit-time accession lifecycle status (queried `2026-12-21`)**, not biological mechanism refutations. `UniProtKB` routinely transitions unreviewed TrEMBL (`A0A...`) entries to `entryType: Inactive` while retaining sequences in `UniParc`; for wet-lab `finding c33` and `c293`, core experimental/metagenomic evidence remains intact. Their Z3/Lean 4 proofs certify arithmetic consistency of the audit-time active/inactive counts rather than biological falsification. *(An independent, mechanism-level pre-wet-lab due-diligence study across the 270 conjectures will be published separately ahead of the January 2027 grant review window at [qed.signalpassai.com](https://qed.signalpassai.com).)*
+
+| # | Slug | Cohort | Registry-Hygiene Scope | Count Certificate | Dossier |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| 24 | `claude_conjecture_c176` | ClaudeConjectures | Focal `4/4` UniProt `Inactive` & Undisclosed NCBI `contaminated` Warning | `Z3` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c176/dossier.json) |
+| 25 | `claude_conjecture_c151` | ClaudeConjectures | Focal `6/6` AlphaFold/UniProt Structural Anchors `Inactive` | `Z3` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c151/dossier.json) |
+| 26 | `claude_conjecture_c304` | ClaudeConjectures | Focal Macaque RefSeq `NC_041754.1` Suppressed (`15/96` non-current) | `Z3` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c304/dossier.json) |
+| 27 | `claude_conjecture_c188` | ClaudeConjectures | Focal `6/8` Natural-Hairpin Models `Inactive` (`5/6` high-pLDDT) | `Z3` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c188/dossier.json) |
+| 28 | `claude_conjecture_c281` | ClaudeConjectures | Comparative RefSeq Suppressed | `Z3` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c281/dossier.json) |
+| 29 | `claude_conjecture_c292` | ClaudeConjectures | Reference Accession Lifecycle Drift | `Z3` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c292/dossier.json) |
+| 30 | `claude_conjecture_c293` | ClaudeConjectures | Supporting Comparative Link `dat9` (`1/4` RefSeq Suppressed; Core Intact) | `Z3` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c293/dossier.json) |
+| 31 | `claude_conjecture_c33` | ClaudeConjectures (Wet-Lab Finding) | `2/17` Coral Assemblies Suppressed (Wet-Lab Assay Intact) | `Z3` + `Lean 4` | [`dossier.json`](dossiers/claude_conjecture_c33/dossier.json) |
 
 ---
 
@@ -101,14 +108,14 @@ Do **not** divide `23` deep-audited paper dossiers by `1,233` total papers, and 
 
 | Target Team | Scope Disclosed | Notice Sent (UTC) | Scheduled Public Date | Upstream Status |
 | :--- | :--- | :---: | :---: | :--- |
-| Intology (`Zochi`) | `tempest_acl`, `csreft` | *Pending* | 2026-12-26 | Pending notice |
-| Google Cloud (`ScientistOne`) | `ai4code`, `3d-object-detection`, `cloudcast-seed1`, `prism-seed1` (`parameter_golf` corroborated) | *Pending* | 2026-12-26 | Pending notice |
-| Anthropic (`Claude Conjectures`) | Registry staleness notices (`c151`, `c176`, `c188`, `c281`, `c292`, `c293`, `c304`, `c33`) | *Pending* | 2026-12-26 | Pending notice |
-| Sakana AI (`AI-Scientist`) | 8 v1 historical baseline dossiers (`gan_diffusion` corroborated) | *Pending* | 2026-12-26 | Pending notice |
-| `AgentAlphaXiv` | `Lab 8` split-brain zips (`01a17466`, `01a174cd`), `19/19` math FP calibration & offline bundling telemetry | *Pending* | 2026-12-26 | Pending notice |
-| HKUDS (`AI-Researcher`) | `gnn_nodeformer`, `fsq`, `dccf`, `hgcl`, `rotation_vq` (`gnn_difformer` corroborated) | *Pending* | 2026-12-26 | Pending notice |
-| ResearAI (`DeepScientist` / WestlakeNLP) | `ds_t_detect`, `ds_tdt` (`ds_a2p` minor eval note) | *Pending* | 2026-12-26 | Pending notice |
-| Analemma (`FARS`) | Faithful-transcription contrast (`0` sealed refutations across 185 repos; `3.20/6` review context) + minor `analemma.bib:L66` note | *Pending* | 2026-12-26 | Courtesy notice |
+| Intology (`Zochi`) | `tempest_acl`, `csreft` | `2026-12-22 14:43` | 2026-12-26 | Notice sent; awaiting reply |
+| Google Cloud (`ScientistOne`) | `ai4code`, `3d-object-detection`, `cloudcast-seed1`, `prism-seed1` (`parameter_golf` corroborated) | `2026-12-22 14:43` | 2026-12-26 | Notice sent; awaiting reply |
+| Anthropic (`Claude Conjectures`) | Registry staleness notices (`c151`, `c176`, `c188`, `c281`, `c292`, `c293`, `c304`, `c33`) | `2026-12-22 14:43` | 2026-12-26 | Notice sent; awaiting reply |
+| Sakana AI (`AI-Scientist`) | 8 v1 historical baseline dossiers (`gan_diffusion` corroborated) | `2026-12-23 07:14` | 2026-12-26 | Delivered to `robert@sakana.ai` (`chrislu@` inactive bounce); awaiting reply |
+| `AgentAlphaXiv` | `Lab 8` split-brain zips (`01a17466`, `01a174cd`), `19/19` math FP calibration & offline bundling telemetry | `2026-12-23 07:14` | 2026-12-26 | Notice sent; awaiting reply |
+| HKUDS (`AI-Researcher`) | `gnn_nodeformer`, `fsq`, `dccf`, `hgcl`, `rotation_vq` (`gnn_difformer` corroborated) | `2026-12-22 13:55` | 2026-12-26 | Notice sent; awaiting reply |
+| ResearAI (`DeepScientist` / WestlakeNLP) | `ds_t_detect`, `ds_tdt` (`ds_a2p` minor eval note) | `2026-12-22 13:55` | 2026-12-26 | **Replied `2026-12-23`**: confirmed findings, shared model-era context, invited follow-up collaboration; preprint & offline archive shared |
+| Analemma (`FARS`) | Faithful-transcription contrast (`0` sealed refutations across 185 repos; `3.20/6` review context) + minor `analemma.bib:L66` note | `2026-12-22 13:54` | 2026-12-26 | Courtesy notice sent |
 
 ---
 
@@ -122,5 +129,6 @@ qedcheck check paper_dir/
 ```
 
 Repository: https://github.com/qedcheck/qedcheck
+Zero-install browser pre-flight & seal explorer: https://qed.signalpassai.com
 
 *Scope note: `qedcheck` provides local single-artifact and basic AST pre-flight linting. Deep cross-artifact audits in this archive are released as self-contained, zero-trust offline verification bundles (`verify_audit.py`). All findings require human review and do not assert author intent.*
